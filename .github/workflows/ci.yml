@@ -7,12 +7,17 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.12"]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
           cache: pip
       - name: Install
         run: |
@@ -24,6 +29,19 @@ jobs:
         run: pytest -q --cache-clear
       - name: Corpus validate
         run: python scripts/validate_corpus.py
+      - name: Cohort registry validate
+        run: python scripts/validate_cohorts.py
+      - name: Exact rational witnesses
+        run: python -m algorithms.oncology_witnesses --verify
+      - name: Trusted manifest & chained ledger replay
+        run: python scripts/run_verified_loop.py --verify-replay
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Secret scan (gitleaks)
         uses: gitleaks/gitleaks-action@v2
         env:

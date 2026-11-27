@@ -1,0 +1,578 @@
+# Clinical oncology benchmark cohorts (as of 2026-11-27).
+# Each cohort cites an exact source_id in corpus/sources.yaml, and each landmark carries
+# its own statistic_type, primary source_url, and sample_basis.
+# Note: calibration / heldout / negative_control are in-repo developer-partitioned
+# evaluation splits committed openly for reproducibility (not externally blinded test data).
+# Automated validation verifies schema, citation links, and monotonicity; primary-paper
+# numeric fidelity relies on manual provenance curation against the linked DOI/URLs.
+# Literature synthesis & mathematical modeling only -- NOT medical advice.
+
+schema_version: 2
+as_of_date: "2026-11-27"
+
+cohorts:
+  # =========================================================================
+  # CALIBRATION SPLIT (in-repo development partition)
+  # =========================================================================
+  - cohort_id: checkmate067-nivo-ipi-os
+    source_id: checkmate067-10yr-nejm-2024
+    nct_id: NCT01844505
+    indication: metastatic_melanoma
+    tumor_class: solid
+    modality: dual_cpi
+    design: phase3_rct
+    endpoint: OS
+    split: calibration
+    expected_regime: durable_survival_signal
+    n_patients: 314
+    median_followup_months: 120.0
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 12.0
+        survival: 0.730
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/full/10.1056/NEJMoa1910836
+        sample_basis: "KM 1-yr OS estimate (N=314 Nivo+Ipi arm)"
+      - month: 36.0
+        survival: 0.580
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/full/10.1056/NEJMoa1910836
+        sample_basis: "KM 3-yr OS estimate (N=314 Nivo+Ipi arm)"
+      - month: 60.0
+        survival: 0.520
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/full/10.1056/NEJMoa1910836
+        sample_basis: "KM 5-yr OS estimate (N=314 Nivo+Ipi arm)"
+      - month: 78.0
+        survival: 0.490
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/10.1056/NEJMoa2407417
+        sample_basis: "KM 6.5-yr OS estimate (N=314 Nivo+Ipi arm)"
+      - month: 120.0
+        survival: 0.430
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/10.1056/NEJMoa2407417
+        sample_basis: "KM 10-yr OS estimate (N=314 Nivo+Ipi arm; mOS 71.9mo)"
+    provenance_note: "CheckMate 067 Nivo+Ipi arm (NEJM 2019 5-yr & NEJM 2024 10-yr final analysis)."
+
+  - cohort_id: euroski-cml-tfr
+    source_id: euroski-final-jco-2024
+    nct_id: NCT01596114
+    indication: cml
+    tumor_class: hema
+    modality: tki_tfr
+    design: phase2_multicenter
+    endpoint: TFR
+    split: calibration
+    expected_regime: durable_survival_signal
+    n_patients: 728
+    median_followup_months: 36.0
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: "BCR-ABL1 <= 0.1% IS (MMR)"
+    landmarks:
+      - month: 6.0
+        survival: 0.610
+        statistic_type: raw_proportion
+        source_url: https://ascopubs.org/doi/10.1200/JCO.23.01647
+        sample_basis: "434/728 (61%) maintaining MMR at 6 months"
+      - month: 36.0
+        survival: 0.460
+        statistic_type: raw_proportion
+        source_url: https://ascopubs.org/doi/10.1200/JCO.23.01647
+        sample_basis: "309/678 (46%) maintaining MMR at 36 months"
+    provenance_note: "EURO-SKI final analysis (JCO 2024, N=728); 2 landmarks insufficient for 3-param parametric cure fit."
+
+  - cohort_id: zuma1-axicel-lbcl-os
+    source_id: zuma1-5yr-blood-2023
+    nct_id: NCT02348216
+    indication: rr_lbcl
+    tumor_class: hema
+    modality: single_cart
+    design: phase2_single_arm
+    endpoint: OS
+    split: calibration
+    expected_regime: durable_survival_signal
+    n_patients: 101
+    median_followup_months: 63.1
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 24.0
+        survival: 0.505
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1182/blood.2022018893
+        sample_basis: "KM 2-yr OS estimate (N=101 modified ITT)"
+      - month: 48.0
+        survival: 0.440
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1182/blood.2022018893
+        sample_basis: "KM 4-yr OS estimate (N=101 modified ITT)"
+      - month: 60.0
+        survival: 0.426
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1182/blood.2022018893
+        sample_basis: "KM 5-yr OS estimate 42.6% (95% CI 32.8-51.9%; N=101)"
+    provenance_note: "ZUMA-1 5-yr follow-up (Neelapu et al., Blood 2023; mFU 63.1mo, mOS 25.8mo)."
+
+  - cohort_id: stupp-gbm-rt-tmz-os
+    source_id: stupp-5yr-lancetoncol-2009
+    nct_id: NCT00006353
+    indication: newly_diagnosed_gbm
+    tumor_class: solid
+    modality: chemoradiation
+    design: phase3_rct
+    endpoint: OS
+    split: calibration
+    expected_regime: non_curative_escape
+    n_patients: 287
+    median_followup_months: 60.0
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 14.6
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM median OS 14.6mo (N=287 RT+TMZ arm)"
+      - month: 24.0
+        survival: 0.272
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 2-yr OS 27.2% (N=287 RT+TMZ arm)"
+      - month: 36.0
+        survival: 0.160
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 3-yr OS 16.0% (N=287 RT+TMZ arm)"
+      - month: 48.0
+        survival: 0.121
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 4-yr OS 12.1% (N=287 RT+TMZ arm)"
+      - month: 60.0
+        survival: 0.098
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 5-yr OS 9.8% (N=287 RT+TMZ arm)"
+    provenance_note: "EORTC-NCIC Stupp 5-yr analysis (Lancet Oncology 2009), RT+TMZ arm."
+
+  - cohort_id: stupp-gbm-rt-alone-os
+    source_id: stupp-5yr-lancetoncol-2009
+    nct_id: NCT00006353
+    indication: newly_diagnosed_gbm
+    tumor_class: solid
+    modality: radiotherapy
+    design: phase3_rct
+    endpoint: OS
+    split: calibration
+    expected_regime: non_curative_escape
+    n_patients: 286
+    median_followup_months: 60.0
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 12.1
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM median OS 12.1mo (N=286 RT-alone arm)"
+      - month: 24.0
+        survival: 0.109
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 2-yr OS 10.9% (N=286 RT-alone arm)"
+      - month: 36.0
+        survival: 0.044
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 3-yr OS 4.4% (N=286 RT-alone arm)"
+      - month: 48.0
+        survival: 0.030
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 4-yr OS 3.0% (N=286 RT-alone arm)"
+      - month: 60.0
+        survival: 0.019
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1016/S1470-2045(09)70025-7
+        sample_basis: "KM 5-yr OS 1.9% (N=286 RT-alone arm)"
+    provenance_note: "EORTC-NCIC Stupp 5-yr analysis (Lancet Oncology 2009), RT-alone control arm."
+
+  - cohort_id: prodige24-pdac-mffx-dfs
+    source_id: prodige24-5yr-jamaoncol-2022
+    nct_id: NCT01526135
+    indication: resected_pdac
+    tumor_class: solid
+    modality: multiagent_chemo
+    design: phase3_rct
+    endpoint: DFS
+    split: calibration
+    expected_regime: non_curative_escape
+    n_patients: 247
+    median_followup_months: 69.7
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 21.4
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://doi.org/10.1001/jamaoncol.2022.3829
+        sample_basis: "KM median DFS 21.4mo (N=247 mFOLFIRINOX arm)"
+      - month: 36.0
+        survival: 0.397
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/full/10.1056/NEJMoa1809775
+        sample_basis: "KM 3-yr DFS 39.7% (N=247 mFOLFIRINOX arm)"
+      - month: 60.0
+        survival: 0.261
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1001/jamaoncol.2022.3829
+        sample_basis: "KM 5-yr DFS 26.1% (N=247 mFOLFIRINOX arm)"
+    provenance_note: "PRODIGE 24 mFOLFIRINOX arm (NEJM 2018 3-yr & JAMA Oncol 2022 5-yr update)."
+
+  # =========================================================================
+  # HELDOUT SPLIT (in-repo evaluation partition -- not externally blinded)
+  # =========================================================================
+  - cohort_id: cartitude1-ciltacel-rrmm-pfs
+    source_id: cartitude1-5yr-jco-2025
+    nct_id: NCT03548207
+    indication: rr_multiple_myeloma
+    tumor_class: hema
+    modality: single_cart
+    design: phase2_single_arm
+    endpoint: PFS
+    split: heldout
+    expected_regime: durable_survival_signal
+    n_patients: 97
+    median_followup_months: 61.3
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: "1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset"
+    landmarks:
+      - month: 12.0
+        survival: 0.770
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1200/JCO-25-00760
+        sample_basis: "KM 12-mo PFS estimate (N=97 treated)"
+      - month: 27.0
+        survival: 0.550
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1200/JCO-25-00760
+        sample_basis: "KM 27-mo PFS estimate (N=97 treated)"
+      - month: 36.0
+        survival: 0.475
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1200/JCO-25-00760
+        sample_basis: "KM 36-mo PFS estimate 47.5% (N=97 treated)"
+      - month: 60.0
+        survival: 0.330
+        statistic_type: raw_proportion
+        source_url: https://doi.org/10.1200/JCO-25-00760
+        sample_basis: "Raw proportion 32/97 (33.0%) alive & PF >=5y (not KM estimate)"
+    provenance_note: "CARTITUDE-1 5-yr update (Jagannath et al., JCO 2025): 60mo value is raw 32/97 subset proportion, excluded from KM curve fitting."
+
+  - cohort_id: keynote522-tnbc-pembro-efs
+    source_id: keynote522-5yr-nejm-2024
+    nct_id: NCT03036488
+    indication: early_tnbc
+    tumor_class: solid
+    modality: perioperative_cpi_chemo
+    design: phase3_rct
+    endpoint: EFS
+    split: heldout
+    expected_regime: durable_survival_signal
+    n_patients: 784
+    median_followup_months: 75.1
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 36.0
+        survival: 0.845
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1056/NEJMoa2409932
+        sample_basis: "KM 3-yr EFS 84.5% (N=784 pembro+chemo arm)"
+      - month: 60.0
+        survival: 0.812
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1056/NEJMoa2409932
+        sample_basis: "KM 5-yr EFS 81.2% (N=784 pembro+chemo arm; 5y OS 86.6%)"
+    provenance_note: "KEYNOTE-522 5-yr OS/EFS publication (Schmid et al., NEJM 2024, mFU 75.1mo)."
+
+  - cohort_id: eliana-tisacel-all-efs
+    source_id: eliana-3yr-jco-2023
+    nct_id: NCT02435849
+    indication: pediatric_rr_ball
+    tumor_class: hema
+    modality: single_cart
+    design: phase2_single_arm
+    endpoint: EFS
+    split: heldout
+    expected_regime: durable_survival_signal
+    n_patients: 79
+    median_followup_months: 38.8
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 24.0
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://doi.org/10.1200/JCO.22.00642
+        sample_basis: "KM median EFS 24.0mo (N=79 infused)"
+      - month: 36.0
+        survival: 0.440
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1200/JCO.22.00642
+        sample_basis: "KM 3-yr EFS 44% (95% CI 31-57%; N=79 infused)"
+    provenance_note: "ELIANA 3-yr update (Laetsch et al., JCO 2023, mFU 38.8mo)."
+
+  - cohort_id: e1910-blina-all-os
+    source_id: nejm-2023-blinatumomab-e1910
+    nct_id: NCT02003222
+    indication: adult_mrd_neg_ball
+    tumor_class: hema
+    modality: bispecific_consolidation
+    design: phase3_rct
+    endpoint: OS
+    split: heldout
+    expected_regime: durable_survival_signal
+    n_patients: 112
+    median_followup_months: 43.0
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: "<0.01% (1e-4) flow cytometry at entry"
+    landmarks:
+      - month: 36.0
+        survival: 0.850
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/full/10.1056/NEJMoa2312948
+        sample_basis: "KM 3-yr OS 85% (N=112 blinatumomab arm vs 68% chemo)"
+    provenance_note: "ECOG-ACRIN E1910 (NEJM 2024, mFU 43mo); single published landmark -> parametric pi unidentifiable."
+
+  - cohort_id: redirectt1-ph1b-taltect-pfs
+    source_id: haematol-2026-redirectt1-ph1b-3yr
+    nct_id: NCT04586426
+    indication: rr_multiple_myeloma
+    tumor_class: hema
+    modality: dual_bispecific
+    design: phase1b_single_arm
+    endpoint: PFS
+    split: heldout
+    expected_regime: durable_survival_signal
+    n_patients: 44
+    median_followup_months: 36.2
+    peer_reviewed: true
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 36.0
+        survival: 0.579
+        statistic_type: km_estimate
+        source_url: https://haematologica.org/article/view/12915
+        sample_basis: "KM 36-mo PFS 57.9% at RP2R (N=44; mFU 36.2mo)"
+    provenance_note: "RedirecTT-1 Ph1b RP2R (Haematologica 2026 P38); single published landmark -> parametric pi unidentifiable."
+
+  - cohort_id: prodige24-pdac-gem-dfs
+    source_id: prodige24-5yr-jamaoncol-2022
+    nct_id: NCT01526135
+    indication: resected_pdac
+    tumor_class: solid
+    modality: chemo_monotherapy
+    design: phase3_rct
+    endpoint: DFS
+    split: heldout
+    expected_regime: non_curative_escape
+    n_patients: 246
+    median_followup_months: 69.7
+    peer_reviewed: true
+    ctgov_results_posted: true
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 12.8
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://doi.org/10.1001/jamaoncol.2022.3829
+        sample_basis: "KM median DFS 12.8mo (N=246 gemcitabine arm)"
+      - month: 36.0
+        survival: 0.214
+        statistic_type: km_estimate
+        source_url: https://www.nejm.org/doi/full/10.1056/NEJMoa1809775
+        sample_basis: "KM 3-yr DFS 21.4% (N=246 gemcitabine arm)"
+      - month: 60.0
+        survival: 0.190
+        statistic_type: km_estimate
+        source_url: https://doi.org/10.1001/jamaoncol.2022.3829
+        sample_basis: "KM 5-yr DFS 19.0% (N=246 gemcitabine arm)"
+    provenance_note: "PRODIGE 24 gemcitabine control arm (NEJM 2018 3-yr & JAMA Oncol 2022 5-yr update)."
+
+  - cohort_id: tg4050-hnscc-ph1-dfs
+    source_id: tg4050-natcomm-2026-adjuvant-hnscc
+    nct_id: NCT04183166
+    indication: resected_hpv_neg_hnscc
+    tumor_class: solid
+    modality: viral_neoantigen_vaccine
+    design: phase1_randomized
+    endpoint: DFS
+    split: heldout
+    expected_regime: immature_signal
+    n_patients: 16
+    median_followup_months: 41.0
+    peer_reviewed: true
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 24.0
+        survival: 1.000
+        statistic_type: raw_proportion
+        source_url: https://doi.org/10.1038/s41467-026-76667-1
+        sample_basis: "16/16 relapse-free at 24mo (Phase 1 exploratory per-protocol arm)"
+      - month: 36.0
+        survival: 1.000
+        statistic_type: raw_proportion
+        source_url: https://doi.org/10.1038/s41467-026-76667-1
+        sample_basis: "16/16 relapse-free at 36mo (Phase 1 exploratory arm; mFU 41mo)"
+    provenance_note: "TG4050 Ph1 adjuvant HNSCC (Nat Commun 2026): n=16 Phase 1 exploratory cohort underpowered for confirmatory plateau."
+
+  # =========================================================================
+  # NEGATIVE CONTROL SPLIT (falsification traps -- false durable_survival_signal FAILS)
+  # =========================================================================
+  - cohort_id: car-prism-hrsmm-mrd
+    source_id: car-prism-cilta-hr-smm-2026
+    nct_id: NCT05767359
+    indication: hr_smoldering_myeloma
+    tumor_class: hema
+    modality: single_cart
+    design: phase2_single_arm
+    endpoint: MRD
+    split: negative_control
+    expected_regime: immature_signal
+    n_patients: 20
+    median_followup_months: 15.3
+    peer_reviewed: true
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: "1e-6 NGS/NGF at month 2"
+    landmarks:
+      - month: 2.0
+        survival: 1.000
+        statistic_type: raw_proportion
+        source_url: https://www.nature.com/articles/s41591-026-04365-y
+        sample_basis: "20/20 MRD-neg (10^-6) at month 2"
+      - month: 15.3
+        survival: 1.000
+        statistic_type: raw_proportion
+        source_url: https://www.nature.com/articles/s41591-026-04365-y
+        sample_basis: "20/20 progression-free at median 15.3mo FU"
+    provenance_note: "CAR-PRISM Nat Med 2026: MRD surrogate + <36mo FU cannot establish durable cure plateau."
+
+  - cohort_id: satricel-esmo2026-1056p-adjuvant-dfs
+    source_id: satri-cel-esmo2026-1056p-adjuvant-annonc
+    nct_id: NCT06857786
+    indication: resected_gastric_gej
+    tumor_class: solid
+    modality: single_cart
+    design: phase1b_single_arm
+    endpoint: DFS
+    split: negative_control
+    expected_regime: immature_signal
+    n_patients: 10
+    median_followup_months: 12.0
+    peer_reviewed: false
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 12.0
+        survival: 1.000
+        statistic_type: raw_proportion
+        source_url: https://doi.org/10.1016/j.annonc.2026.08.1241
+        sample_basis: "10/10 recurrence-free (7>12mo, 5>18mo, cutoff 2026-09-14)"
+    provenance_note: "ESMO 2026 Poster 1056P (Ann Oncol Nov 2026): uncontrolled n=10 short-FU consolidation signal."
+
+  - cohort_id: satricel-ct041-st01-gastric-os
+    source_id: lancet-2025-satri-cel-ct041
+    nct_id: NCT04581473
+    indication: advanced_gastric_gej
+    tumor_class: solid
+    modality: single_cart
+    design: phase2_rct
+    endpoint: OS
+    split: negative_control
+    expected_regime: non_curative_escape
+    n_patients: 104
+    median_followup_months: 14.4
+    peer_reviewed: true
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 7.92
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://pubmed.ncbi.nlm.nih.gov/40460847/
+        sample_basis: "KM median OS 7.92mo (N=104 satri-cel ITT arm)"
+    provenance_note: "CT041-ST-01 Lancet 2025 RCT in 3L+ G/GEJC: rapid late-line decay (mOS 7.92mo)."
+
+  - cohort_id: bnt122-01-crc-terminated
+    source_id: biontech-2026-crc-bnt122-terminated
+    nct_id: NCT04486378
+    indication: resected_ctdna_pos_crc
+    tumor_class: solid
+    modality: mrna_neoantigen_vaccine
+    design: phase2_rct
+    endpoint: OS
+    split: negative_control
+    expected_regime: non_curative_escape
+    n_patients: 327
+    median_followup_months: 24.0
+    peer_reviewed: false
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: true
+    assay_sensitivity: "Signatera ctDNA-positive at enrollment"
+    landmarks: []
+    provenance_note: "Terminated Aug 2026 after DSMB OS imbalance; DSMB tables remain unpublished as of 2026-11-27."
+
+  - cohort_id: lotis5-dlbcl-loncar-pfs
+    source_id: lotis5-press-topline-jun2026
+    nct_id: NCT04384484
+    indication: rr_dlbcl
+    tumor_class: hema
+    modality: adc_plus_mab
+    design: phase3_rct
+    endpoint: PFS
+    split: negative_control
+    expected_regime: non_curative_escape
+    n_patients: 440
+    median_followup_months: 24.0
+    peer_reviewed: false
+    ctgov_results_posted: false
+    terminated_for_harm_or_futility: false
+    assay_sensitivity: null
+    landmarks:
+      - month: 6.1
+        survival: 0.500
+        statistic_type: km_median
+        source_url: https://ir.adctherapeutics.com/2026-06-03-ADC-Therapeutics-Announces-Results-From-LOTIS-5-Phase-3-Confirmatory-Clinical-Trial-of-ZYNLONTA-R-in-Combination-with-Rituximab-in-Relapsed-or-Refractory-Diffuse-Large-B-Cell-Lymphoma
+        sample_basis: "Press-reported IRC median PFS 6.1mo (N=440 total trial; ASH #920 pending)"
+    provenance_note: "LOTIS-5 press topline (ASH 2026 #920 pending): rapid PFS decay (6.1mo) & OS HR 0.96."

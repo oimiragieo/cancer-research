@@ -510,3 +510,30 @@ Primary append-only board for oncology cure hill-climb (cancer-research analog o
 - Embargoed ESMO ≠ Results
 - HR-SMM MRD ≠ solid cure
 
+## Update (Ralph wakes #28–#30 catch-up) — 2026-11-27
+
+### Researched
+- Full 13-query catch-up across ClinicalTrials.gov v2 API, ESMO 2026 (post-Oct-19 embargo lift), SNO 2026 (*Neuro-Oncology*), and ASH 2026 abstract program
+- Sentinels S1–S8: `IMCODE003`, `MonumenTAL-6`, `LOTIS-5`, `CAR-PRISM`, `GIANT`, `Satri-cel NCT06857786`, `TG4050`, `NCT07066995`, `GCAR1`, `RedirecTT-1`, `BNT122-01`, TNBC neoantigen RCT, CLDN18.2 sequencing
+
+### Banked progress
+- **Satri-cel (`NCT06857786`, CT041-CG4010) ESMO 2026 Poster 1056P** (`Annals of Oncology` Nov 2026, `10.1016/j.annonc.2026.08.1241`): embargo lifted (cutoff 2026-09-14). `n=10` ultra-high-risk post-D2 R0 G/GEJC; **0/10 recurrences**, 12-mo DFS 100% (7>12mo, 5>18mo, 2>21mo), Gr 1–2 CRS 80%, 0% ICANS — uncontrolled small-n early consolidation signal (not a cure plateau)
+- **TG4050 (`NCT04183166`)**: peer-reviewed *Nature Communications* 2026 (`10.1038/s41467-026-76667-1`, PMID 42744798) + 3-yr 100% DFS (`0/16` vs `3/16` at 41mo mFU) + Phase 2 randomization complete (`n=38`, 2-yr DFS readout Q1 2028)
+- **IMCODE003 (`NCT05968326`)**: CT.gov v2 status flipped `RECRUITING` → **`ACTIVE_NOT_RECRUITING`** (`n=260`, updated 2026-09-09) — enrollment closed, now tracking DFS events
+- **GIANT (`NCT06816927`)**: peer-indexed SNO 2026 *Neuro-Oncology* abstract (`10.1093/neuonc/noag189.562`, Nov 2026) detailing perioperative PD-1/LAG-3 immune remodeling design (`Stage 1 n=6–12`)
+- **MonumenTAL-6 (`NCT06208150`) & LOTIS-5 (`NCT04384484`)**: scheduled for ASH 2026 Oral Abstracts **#0426** (Dec 12) and **#920** (Dec 14), respectively
+- **Long-term benchmark landmarks banked:** CheckMate 067 10-yr OS (`NEJM 2024`) and EURO-SKI final CML TFR (`JCO 2024`) for machine-readable cohort calibration
+
+### Negatives held (as of 2026-11-27)
+- `IMCODE003` (`NCT05968326`) interim DFS/OS Results still ABSENT (`hasResults: false`, primaryCompletion `2031-01-01`)
+- `MonumenTAL-6` full KM/safety tables & peer manuscript still ABSENT pre-Dec-12 presentation
+- `LOTIS-5` peer-reviewed primary manuscript still ABSENT pre-Dec-14 presentation
+- `CAR-PRISM` mature `>=24mo` full-cohort update still ABSENT
+- `GIANT` Stage 1 go/no-go decision & OS/PFS efficacy still ABSENT
+- `NCT07066995` dual PDAC CAR-T DLT, `GCAR1` expanded cohort, `RedirecTT-1` extended NEJM FU, `BNT122-01` full DSMB OS tables, TNBC randomized neoantigen OS, and zolbetuximab vs satri-cel H2H sequencing all remain ABSENT
+
+### Do not equate
+- `Satri-cel` `n=10` uncontrolled 12-mo adjuvant DFS ≠ randomized 3-yr cure fraction
+- `ACTIVE_NOT_RECRUITING` (`IMCODE003`) ≠ Results posted
+- Scheduled ASH oral abstracts (`#0426`, `#920`) ≠ published peer-reviewed KM/safety tables
+- `TG4050` Ph1 `n=16` HNSCC ≠ confirmatory Ph3 or PDAC/GBM cure

@@ -1,0 +1,14 @@
+{
+  "combined_sha256": "b272a6c713d6af5884aa9f5d2f05f950caac711e8f6cae70108754ebe239c867",
+  "files": {
+    "algorithms/cure_fraction.py": "a68c421936de2353b668d963610d460533c44e8d58faa7ab37a5c8b7b0f35435",
+    "algorithms/evolutionary_control.py": "976283241bddec87c95ef5228dda86f5e3e2a26b447e61a1c54e041940cdc456",
+    "algorithms/oncology_escape_graph.py": "481abc0df7a001378129a35034c1d009ffa89b2d479d375c7c4f798dcb028804",
+    "algorithms/oncology_witnesses.py": "57a91031e147128210c33eab94ee08962114c51f7f838517f41546c4b852aaa7",
+    "algorithms/verified_loop.py": "d036d690203881773c3bfaffda847ba99f740d8060a1754c05c3013b31fd180a",
+    "corpus/sources.yaml": "e1f306f10c1752515a5ae32c1269d19b31cc28ce97b8c4f95d0cac4bed3a44dc",
+    "data/clinical_cohorts.yaml": "fb31015aeb7eb3ccbd2fc89c7fdd1753c385ba9d7aa40b5c9173d951af3d0504",
+    "scripts/run_verified_loop.py": "d0c80ded6f4c7bc13c9f598bbb4b4a96f7c26674fb5f5c57dc09ad7482a6b0e0"
+  },
+  "schema_version": 1
+}

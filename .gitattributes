@@ -1,0 +1,10 @@
+# Keep pinned code, data, ledger, and docs LF-normalized across Linux and Windows checkouts.
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf

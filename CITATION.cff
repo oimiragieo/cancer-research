@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this oncology evidence corpus, exact rational witnesses, or verified mathematical modeling harness in research, please cite it using the metadata below."
+title: "cancer-research: Open-Source Oncology Evidence Registry & Verified Mathematical Oncology Engine"
+version: 0.2.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/oimiragieo/cancer-research"
+keywords:
+  - oncology
+  - mathematical-oncology
+  - mixture-cure-models
+  - evolutionary-therapy
+  - clinical-trials
+  - reproducible-research
+authors:
+  - alias: "oimiragieo"
+    name: "Cancer Research Contributors"

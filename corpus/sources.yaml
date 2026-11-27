@@ -1359,3 +1359,171 @@ sources:
   confidence: medium
   summary: "Wake #27: GCAR1 ASPS solid CAR PoC banked; CAR-PRISM 24mo / satri ESMO embargo / GIANT go-no-go still ABSENT."
 
+- id: satri-cel-esmo2026-1056p-adjuvant-annonc
+  title: "ESMO 2026 1056P (Annals of Oncology) -- Satri-cel consolidation after adjuvant chemo in high-risk G/GEJC (NCT06857786)"
+  url: https://doi.org/10.1016/j.annonc.2026.08.1241
+  year: 2026
+  topics: [CLDN18.2, CAR-T, gastric, adjuvant, solid]
+  confidence: medium
+  summary: "ESMO 2026 1056P embargo lifted (Ann Oncol Nov 2026; cutoff 2026-09-14): n=10 post-D2 R0 (y)pT4aN+/T4bNany G/GEJC infused (90% diffuse, 70% signet-ring); 0/10 recurrences, 12mo DFS 100% (7>12mo, 5>18mo, 2>21mo; mDFS NR); Gr1-2 CRS 80%, 0% ICANS. Uncontrolled small-n short-FU signal -- NOT a cure plateau."
+- id: tg4050-natcomm-2026-adjuvant-hnscc
+  title: "Nature Communications 2026 -- TG4050 individualized MVA neoantigen vaccine as adjuvant HNSCC therapy (NCT04183166)"
+  url: https://doi.org/10.1038/s41467-026-76667-1
+  year: 2026
+  topics: [vaccine, neoantigen, HNSCC, adjuvant, solid]
+  confidence: high
+  summary: "Peer-reviewed Nat Commun 2026 (PMID 42744798; beyond medRxiv preprint) + 3-yr FU (NEC/Transgene Sep 2026): Ph1 adjuvant HPV-neg HNSCC immediate TG4050 0/16 relapses at >3yr (41mo mFU) vs 3/16 observation; Phase 2 randomization complete (n=38, 2yr DFS primary expected Q1 2028). Small-n Ph1 != confirmatory cure."
+- id: imcode003-active-not-recruiting-dfs-absent-wake28
+  title: "IMCODE003 NCT05968326 flipped ACTIVE_NOT_RECRUITING -- interim DFS still ABSENT (wake #28)"
+  url: https://clinicaltrials.gov/study/NCT05968326
+  year: 2026
+  topics: [vaccine, PDAC, negative, ctgov]
+  confidence: high
+  summary: "CT.gov v2 verified 2026-11-27 (lastUpdatePosted 2026-09-09): status flipped RECRUITING -> ACTIVE_NOT_RECRUITING (n=260, primaryCompletion 2031-01-01, hasResults=false). Unaffected by BNT122-01 CRC stop; interim DFS/OS Results remain ABSENT."
+- id: nct07066995-pdac-dual-cart-dlt-absent-wake28
+  title: "NCT07066995 MSLN+CLDN18.2 dual CAR-T PDAC still RECRUITING -- DLT still ABSENT (wake #28)"
+  url: https://clinicaltrials.gov/study/NCT07066995
+  year: 2026
+  topics: [PDAC, CAR-T, dual-target, negative, recruiting]
+  confidence: high
+  summary: "CT.gov v2 verified 2026-11-27 (lastUpdatePosted 2025-07-15, n=60, hasResults=false) + Oct 2026 review PMC13692927: BAH2573-102 remains RECRUITING; first-patient DLT and efficacy Results remain ABSENT."
+- id: gcar1-nct07104682-expanded-cohort-absent-wake28
+  title: "GCAR1 NCT07104682 GPNMB CAR-T ASPS expanded cohort still ABSENT (wake #28)"
+  url: https://clinicaltrials.gov/study/NCT07104682
+  year: 2026
+  topics: [solid, CAR-T, ASPS, negative]
+  confidence: high
+  summary: "CT.gov v2 verified 2026-11-27: ACTIVE_NOT_RECRUITING with enrollment=1, hasResults=false (lastUpdatePosted 2026-08-04). No expanded cohort or durability beyond ~3mo SD published."
+- id: wake28-bank
+  title: "Ralph wake #28 bank summary (post-ESMO 2026 catch-up)"
+  url: https://doi.org/10.1016/j.annonc.2026.08.1241
+  year: 2026
+  topics: [meta, ralph]
+  confidence: high
+  summary: "Wake #28 (2026-11-27): Satri-cel ESMO 2026 1056P (0/10 relapse, 12mo DFS 100%, small-n), TG4050 Nat Commun 2026 + Ph2 randomized, and IMCODE003 ACTIVE_NOT_RECRUITING flip banked; IMCODE DFS / NCT07066995 DLT / GCAR1 expansion still ABSENT."
+- id: monumental6-ash2026-abstract0426-scheduled-wake29
+  title: "MonumenTAL-6 NCT06208150 ASH 2026 Oral Abstract #0426 scheduled -- full KM/peer manuscript still ABSENT (wake #29)"
+  url: https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026
+  year: 2026
+  topics: [myeloma, bispecific, dual-target, press-neq-peer, negative]
+  confidence: medium
+  summary: "J&J ASH 2026 schedule (Nov 2026) + CT.gov v2 (lastUpdatePosted 2026-11-03, n=838, ACTIVE_NOT_RECRUITING, hasResults=false): primary analysis scheduled for Oral Abstract #0426 (Dec 12, 2026; prior topline Tec-Tal PFS HR 0.11, OS HR 0.38). Full KM medians/safety tables & peer manuscript still ABSENT as of 2026-11-27."
+- id: lotis5-ash2026-abstract920-scheduled-wake29
+  title: "LOTIS-5 NCT04384484 ASH 2026 Oral Abstract #920 scheduled -- peer manuscript still ABSENT (wake #29)"
+  url: https://clinicaltrials.gov/study/NCT04384484
+  year: 2026
+  topics: [DLBCL, ADC, press-neq-peer, negative]
+  confidence: medium
+  summary: "ASH 2026 Oral #920 scheduled Dec 14, 2026 (prior topline Lonca-R vs R-GemOx mPFS 6.1 vs 4.7mo HR 0.73, CR 39.5% vs 26.7%, OS HR 0.96); CT.gov v2 ACTIVE_NOT_RECRUITING (n=440, hasResults=false). Peer-reviewed Blood/Lancet primary manuscript still ABSENT as of 2026-11-27."
+- id: car-prism-mature-24mo-still-absent-wake29
+  title: "CAR-PRISM NCT05767359 mature 24mo full-cohort update still ABSENT (wake #29)"
+  url: https://clinicaltrials.gov/study/NCT05767359
+  year: 2026
+  topics: [myeloma, CAR-T, MRD, negative]
+  confidence: high
+  summary: "CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, n=20, lastUpdatePosted 2026-03-12, hasResults=false): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). MRD!=cured; hema!=solid."
+- id: redirectt1-nejm-extended-fu-absent-wake29
+  title: "RedirecTT-1 NCT04586426 extended NEJM peer FU still ABSENT (wake #29)"
+  url: https://clinicaltrials.gov/study/NCT04586426
+  year: 2026
+  topics: [myeloma, bispecific, dual-target, negative]
+  confidence: high
+  summary: "CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, completion 2026-10-27, hasResults=false): no newer peer NEJM EMD extended-FU manuscript beyond mFU 12.6mo (Haematologica P38/P40 already banked)."
+- id: checkmate067-10yr-nejm-2024
+  title: "NEJM 2024 -- Final 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma (CheckMate 067)"
+  url: https://www.nejm.org/doi/10.1056/NEJMoa2407417
+  year: 2024
+  topics: [melanoma, CPI, dual-target, cure-plateau, phase3]
+  confidence: high
+  summary: "Final 10-yr CheckMate 067 (NCT01844505, N=945): 10-yr OS 43% Nivo+Ipi (mOS 71.9mo), 37% Nivo (mOS 36.9mo), 19% Ipi (mOS 19.9mo); landmark Nivo+Ipi OS 73% (1y), 58% (3y), 52% (5y), 49% (6.5y), 43% (10y); 96% 10-yr MSS if PF at 3y."
+- id: euroski-final-jco-2024
+  title: "JCO 2024 -- European Stop Tyrosine Kinase Inhibitor Trial (EURO-SKI) Final Analysis in CML"
+  url: https://ascopubs.org/doi/10.1200/JCO.23.01647
+  year: 2024
+  topics: [CML, TKI, TFR, cure-plateau, functional-cure]
+  confidence: high
+  summary: "EURO-SKI final analysis (N=728): molecular recurrence-free survival (MMR) 61% at 6mo (434/728) and 46% at 36mo (309/678), showing sharp early relapse then durable functional-cure plateau."
+- id: wake29-bank
+  title: "Ralph wake #29 bank summary (ASH 2026 hema schedule + landmark calibration pins)"
+  url: https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026
+  year: 2026
+  topics: [meta, ralph]
+  confidence: high
+  summary: "Wake #29 (2026-11-27): MonumenTAL-6 ASH #0426 & LOTIS-5 ASH #920 scheduled (Dec 2026) -- peer tables still ABSENT; CAR-PRISM 24mo & RedirecTT-1 extended NEJM still ABSENT; banked CheckMate 067 10yr NEJM & EURO-SKI JCO 2024 landmarks."
+- id: giant-sno2026-neuroonc-immune-remodeling
+  title: "Neuro-Oncology Nov 2026 (SNO 2026) -- GIANT NCT06816927 perioperative PD-1/LAG-3 immune remodeling in ndGBM"
+  url: https://doi.org/10.1093/neuonc/noag189.562
+  year: 2026
+  topics: [GBM, IO, neoadjuvant, TME]
+  confidence: medium
+  summary: "Peer-indexed Neuro-Oncology SNO 2026 abstract (Nov 1, 2026) + CT.gov v2 (RECRUITING, n=92, lastUpdatePosted 2026-09-17, hasResults=false): perioperative nivo+relatlimab 8-14d pre-resection in ndGBM with Stage 1 safety/biologic run-in (n=6-12); formal Stage 1 go/no-go and efficacy OS/PFS still ABSENT."
+- id: bnt122-01-dsmb-os-tables-absent-wake30
+  title: "BNT122-01 NCT04486378 CRC autogene cevumeran full DSMB OS tables still ABSENT (wake #30)"
+  url: https://clinicaltrials.gov/study/NCT04486378
+  year: 2026
+  topics: [CRC, vaccine, negative, ctgov]
+  confidence: high
+  summary: "CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, n=327, lastUpdatePosted 2026-10-07, primaryCompletion 2026-11, hasResults=false): full DSMB OS tables remain unpublished. Adjacency filter preserved vs PDAC IMCODE003."
+- id: tnbc-neoantigen-randomized-os-absent-wake30
+  title: "TNBC personalized neoantigen vaccine randomized OS Results still ABSENT (wake #30)"
+  url: https://acir.org/weekly-digests/2026/march/neoantigen-vaccination-boosts-long-lasting-t-cell-responses-in-tnbc
+  year: 2026
+  topics: [TNBC, vaccine, neoantigen, negative]
+  confidence: high
+  summary: "Recheck 2026-11-27: no randomized Phase 2/3 OS Results posted for personalized neoantigen vaccines in TNBC; Nature Ph1 adjuvant (n=14) and VITAL-TNBC NCT07652242 remain early-phase/recruiting."
+- id: frontiers-onc-2026-gi-cart-satri-review-wake30
+  title: "Frontiers in Oncology Nov 2026 -- CAR-T and CAR-NK targets in GI malignancies (satri-cel sequencing still ABSENT)"
+  url: https://doi.org/10.3389/fonc.2026.1960663
+  year: 2026
+  topics: [CLDN18.2, CAR-T, gastric, review, negative]
+  confidence: high
+  summary: "Peer review (Nov 5, 2026) summarizing GI CAR-T/CAR-NK including satri-cel CT041-CG4006 (ORR 57.1%, DCR 75.0%) and CT041-ST-01; head-to-head randomized sequencing vs zolbetuximab mAb remains ABSENT as of 2026-11-27."
+- id: wake30-bank
+  title: "Ralph wake #30 bank summary (GBM SNO abstract + negative checks)"
+  url: https://doi.org/10.1093/neuonc/noag189.562
+  year: 2026
+  topics: [meta, ralph]
+  confidence: high
+  summary: "Wake #30 (2026-11-27): GIANT SNO 2026 Neuro-Oncology abstract & Frontiers GI CAR-T review banked; GIANT go/no-go, BNT122-01 DSMB OS tables, TNBC randomized OS, and zolbetuximab vs satri-cel H2H remain ABSENT."
+- id: zuma1-5yr-blood-2023
+  title: "Blood 2023 -- Five-year follow-up of ZUMA-1 axicabtagene ciloleucel in refractory LBCL"
+  url: https://doi.org/10.1182/blood.2022018893
+  year: 2023
+  topics: [LBCL, CAR-T, CD19, cure-plateau, long-term-fu]
+  confidence: high
+  summary: "Neelapu et al. Blood 2023 (mFU 63.1mo, N=101): mOS 25.8mo, 5y OS 42.6% (95% CI 32.8-51.9%), 5y DSS 51.0%, 31% ongoing responses."
+- id: prodige24-5yr-jamaoncol-2022
+  title: "JAMA Oncology 2022 -- PRODIGE 24 five-year outcomes of mFOLFIRINOX vs gemcitabine in resected PDAC"
+  url: https://doi.org/10.1001/jamaoncol.2022.3829
+  year: 2022
+  topics: [PDAC, chemo, adjuvant, phase3, long-term-fu]
+  confidence: high
+  summary: "Conroy et al. JAMA Oncol 2022 (mFU 69.7mo, N=493): mFOLFIRINOX vs gemcitabine mDFS 21.4 vs 12.8mo, 5y DFS 26.1% vs 19.0%; mOS 53.5 vs 35.5mo, 5y OS 43.2% vs 31.4%."
+- id: stupp-5yr-lancetoncol-2009
+  title: "Lancet Oncology 2009 -- Five-year analysis of EORTC-NCIC RT+TMZ vs RT alone in GBM"
+  url: https://doi.org/10.1016/S1470-2045(09)70025-7
+  year: 2009
+  topics: [GBM, chemoradiation, phase3, long-term-fu]
+  confidence: high
+  summary: "Stupp et al. Lancet Oncol 2009 (N=573): RT+TMZ vs RT alone 2y OS 27.2% vs 10.9%, 3y OS 16.0% vs 4.4%, 4y OS 12.1% vs 3.0%, 5y OS 9.8% vs 1.9%."
+- id: cartitude1-5yr-jco-2025
+  title: "JCO 2025 -- Long-Term (>=5-Year) Remission and Survival With Cilta-cel in CARTITUDE-1 RRMM"
+  url: https://doi.org/10.1200/JCO-25-00760
+  year: 2025
+  topics: [myeloma, CAR-T, BCMA, long-term-fu]
+  confidence: high
+  summary: "Jagannath et al. JCO 2025 (mFU 61.3mo, N=97): mOS 60.7mo; raw subset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg."
+- id: eliana-3yr-jco-2023
+  title: "JCO 2023 -- Three-Year Update of ELIANA Tisagenlecleucel in Pediatric/YA R/R B-ALL"
+  url: https://doi.org/10.1200/JCO.22.00642
+  year: 2023
+  topics: [ALL, CAR-T, CD19, long-term-fu]
+  confidence: high
+  summary: "Laetsch et al. JCO 2023 (mFU 38.8mo, N=79): mEFS 24mo, 3y EFS 44% (95% CI 31-57%), 3y OS 63% (95% CI 51-73%), 3y RFS 52% censored."
+- id: keynote522-5yr-nejm-2024
+  title: "NEJM 2024 -- Overall Survival with Pembrolizumab in Early-Stage TNBC (KEYNOTE-522 5-yr)"
+  url: https://doi.org/10.1056/NEJMoa2409932
+  year: 2024
+  topics: [TNBC, CPI, neoadjuvant, phase3, long-term-fu]
+  confidence: high
+  summary: "Schmid et al. NEJM 2024 (mFU 75.1mo, N=1174): 5y OS 86.6% vs 81.7% (HR 0.66, P=0.002); 5y EFS 81.2% vs 72.2% (HR 0.65)."

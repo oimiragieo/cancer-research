@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import unittest
 
-from algorithms.tumor_burden import Params, POLICIES, simulate, summary
+from algorithms.tumor_burden import POLICIES, Params, simulate, summary
 
 
 class TestTumorBurden(unittest.TestCase):

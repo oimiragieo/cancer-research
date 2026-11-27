@@ -234,3 +234,26 @@
 - **GCAR1** GPNMB CAR-T ASPS Nat Cancer n=1 interim banked (PoC ≠ cure)
 - Rotated NEXT_QUERIES → TG4050 Ph2 / dual CAR / TNBC
 
+## Tick 28 — 2026-11-27 (Ralph wake #28 — Post-ESMO 2026 Catch-Up)
+
+- **Satri-cel (`NCT06857786`) ESMO 2026 1056P** (`Annals of Oncology` Nov 2026, `10.1016/j.annonc.2026.08.1241`): embargo lifted! Cutoff 2026-09-14: `n=10` high-risk post-D2 R0 G/GEJC, **0/10 recurrences**, 12-mo DFS 100% (7>12mo, 5>18mo, 2>21mo), Gr 1-2 CRS 80%, 0% ICANS (uncontrolled small-n, short FU ≠ cure)
+- **TG4050 (`NCT04183166`)**: peer-reviewed *Nature Communications* 2026 (`10.1038/s41467-026-76667-1`, PMID 42744798) + 3-yr 100% DFS (`0/16` vs `3/16` at 41mo mFU) + Phase 2 randomization complete (`n=38`, topline Q1 2028)
+- **IMCODE003 (`NCT05968326`)**: CT.gov v2 flipped `RECRUITING` → **`ACTIVE_NOT_RECRUITING`** (`n=260`, `lastUpdatePosted: 2026-09-09`, `hasResults: false`); interim DFS Results still ABSENT
+- `NCT07066995` dual MSLN+CLDN18.2 PDAC CAR-T: still `RECRUITING`; DLT still ABSENT
+- `GCAR1` (`NCT07104682`): `ACTIVE_NOT_RECRUITING` (`n=1`); expanded cohort still ABSENT
+
+## Tick 29 — 2026-11-27 (Ralph wake #29 — Post-ASH 2026 Hema Schedule & Landmarks)
+
+- **MonumenTAL-6 (`NCT06208150`)**: ASH 2026 **Oral Abstract #0426** scheduled Dec 12, 2026 (`ACTIVE_NOT_RECRUITING`, `n=838`, CT.gov updated 2026-11-03); full KM/safety tables & peer manuscript still ABSENT as of 2026-11-27
+- **LOTIS-5 (`NCT04384484`)**: ASH 2026 **Oral Abstract #920** scheduled Dec 14, 2026 (`ACTIVE_NOT_RECRUITING`, `n=440`); peer *Blood*/*Lancet* manuscript still ABSENT
+- **CAR-PRISM (`NCT05767359`)**: mature `>=24mo` full-cohort update still ABSENT (remains Nat Med 15.3mo mFU)
+- **RedirecTT-1 (`NCT04586426`)**: extended NEJM peer FU beyond 12.6mo still ABSENT (`hasResults: false`)
+- Banked primary peer-reviewed calibration landmarks: **CheckMate 067 10-yr OS** (`NEJM 2024`) and **EURO-SKI final analysis** (`JCO 2024`)
+
+## Tick 30 — 2026-11-27 (Ralph wake #30 — GBM SNO 2026 & Negative Controls)
+
+- **GIANT (`NCT06816927`)**: peer-indexed SNO 2026 *Neuro-Oncology* abstract (`10.1093/neuonc/noag189.562`, Nov 2026) banked (Stage 1 `n=6-12` perioperative nivo+relatlimab TME immune remodeling); formal go/no-go & OS/PFS efficacy still ABSENT
+- **BNT122-01 (`NCT04486378`)**: CT.gov updated 2026-10-07 (`ACTIVE_NOT_RECRUITING`, `n=327`, `hasResults: false`); full DSMB OS tables still ABSENT
+- **TNBC personalized neoantigen RCT OS**: still ABSENT
+- **Zolbetuximab vs satri-cel sequencing**: Nov 2026 *Frontiers in Oncology* review (`10.3389/fonc.2026.1960663`) banked; H2H randomized sequencing still ABSENT
+- Rotated `NEXT_QUERIES` for post-ASH Dec 2026 (`MonumenTAL-6 #0426`, `LOTIS-5 #920`) and 2027 solid-tumor readouts
