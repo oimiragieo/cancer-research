@@ -1,0 +1,107 @@
+{
+  "claims": [
+    {
+      "binding": {
+        "artifact_id": "W01_competitive_release_counterexample",
+        "artifact_type": "witness_id",
+        "expected_value": true,
+        "field": "passed"
+      },
+      "claim": "Exact witness W01_competitive_release_counterexample passed its stated premise and counterexample.",
+      "claim_id": "C01"
+    },
+    {
+      "binding": {
+        "artifact_id": "W02_single_target_escape_floor",
+        "artifact_type": "witness_id",
+        "expected_value": true,
+        "field": "passed"
+      },
+      "claim": "Exact witness W02_single_target_escape_floor passed its stated premise and counterexample.",
+      "claim_id": "C02"
+    },
+    {
+      "binding": {
+        "artifact_id": "W03_dual_target_orthogonality_and_correlated_collapse",
+        "artifact_type": "witness_id",
+        "expected_value": true,
+        "field": "passed"
+      },
+      "claim": "Exact witness W03_dual_target_orthogonality_and_correlated_collapse passed its stated premise and counterexample.",
+      "claim_id": "C03"
+    },
+    {
+      "binding": {
+        "artifact_id": "W04_neoadjuvant_priming_vs_exhaustion_window",
+        "artifact_type": "witness_id",
+        "expected_value": true,
+        "field": "passed"
+      },
+      "claim": "Exact witness W04_neoadjuvant_priming_vs_exhaustion_window passed its stated premise and counterexample.",
+      "claim_id": "C04"
+    },
+    {
+      "binding": {
+        "artifact_id": "W05_mrd_assay_detection_illusion",
+        "artifact_type": "witness_id",
+        "expected_value": true,
+        "field": "passed"
+      },
+      "claim": "Exact witness W05_mrd_assay_detection_illusion passed its stated premise and counterexample.",
+      "claim_id": "C05"
+    },
+    {
+      "binding": {
+        "artifact_id": "W06_cure_fraction_followup_identifiability",
+        "artifact_type": "witness_id",
+        "expected_value": true,
+        "field": "passed"
+      },
+      "claim": "Exact witness W06_cure_fraction_followup_identifiability passed its stated premise and counterexample.",
+      "claim_id": "C06"
+    },
+    {
+      "binding": {
+        "artifact_id": "car-prism-hrsmm-mrd",
+        "artifact_type": "cohort_id",
+        "expected_value": 15.3,
+        "field": "median_followup_months"
+      },
+      "claim": "CAR-PRISM follow-up is 15.3 months in the benchmark registry.",
+      "claim_id": "C07"
+    },
+    {
+      "binding": {
+        "artifact_id": "224d18ca1e9b866b492d79d99b8193d16a013ce8b7d7b215b7886805b281c80b",
+        "artifact_type": "ledger_entry_sha256",
+        "expected_value": "HUMAN_REVIEW_WAIT",
+        "field": "status"
+      },
+      "claim": "The verified discovery ledger terminates at human review.",
+      "claim_id": "C08"
+    },
+    {
+      "binding": {
+        "artifact_id": "MATH-W06-IDENTIFIABILITY",
+        "artifact_type": "problem_id",
+        "expected_value": "OPEN_MATH_PROBLEM",
+        "field": "status"
+      },
+      "claim": "The W06 identifiability question remains an open math problem.",
+      "claim_id": "C09"
+    },
+    {
+      "binding": {
+        "artifact_id": "checkmate067-10yr-nejm-2024",
+        "artifact_type": "source_id",
+        "expected_value": 2024,
+        "field": "year"
+      },
+      "claim": "The corpus records the final CheckMate 067 analysis in 2024.",
+      "claim_id": "C10"
+    }
+  ],
+  "epistemic_tag": "MATHEMATICAL_HYPOTHESIS_ONLY",
+  "schema_version": 1,
+  "status": "HUMAN_REVIEW_WAIT"
+}

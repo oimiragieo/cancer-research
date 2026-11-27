@@ -24,7 +24,24 @@ Every entry in `corpus/sources.yaml` and `data/clinical_cohorts.yaml` follows st
 5. **In-Repo Partitioning & Explicit Cost Modeling:** `calibration`, `heldout`, and `negative_control` are developer-partitioned in-repo evaluation splits (enforcing explicit heldout non-regression and 100% negative-control specificity in Loop 1). Loop 2 models within-model Lotka–Volterra sensitivity with explicit `2x` dual-agent burden costs, per-world adversarial escape assertions, and verified monotone ratchet auto-stopping.
 6. **Human Review Stop State (`HUMAN_REVIEW_WAIT`):** All promoted configurations stop at `HUMAN_REVIEW_WAIT` as testable mathematical hypotheses.
 
-## 3. Reproducing Every Gate Locally
+## 3. Paper Math Mining & Mechanical Manuscript Referee
+
+`algorithms/paper_math_miner.py` deterministically scans all curated sources and benchmark
+cohorts, or user-supplied Markdown, text, and LaTeX papers. Regex-based extraction records
+typed equations, ODE/dynamical terms, survival statistics, MRD thresholds, and sample or
+follow-up values with source/cohort/file provenance. Ranked problem cards use the documented
+product of clinical leverage, mathematical tractability, and capped evidence availability.
+They are open questions tagged `MATHEMATICAL_HYPOTHESIS_ONLY`, not clinical findings.
+
+`algorithms/paper_rsi_synthesizer.py` runs four fixed refinement rounds. Its mechanical
+referee fails closed on claim-ledger drift, fabricated citations, missing premises or
+negative controls, placeholders or overclaims, and malformed LaTeX/BibTeX. The final
+candidate must score `1.0` with zero hard failures. Each round and the terminal
+`HUMAN_REVIEW_WAIT` receipt are hash-chained in `results/paper_rsi_ledger.jsonl`; `--verify`
+rebuilds the complete bundle and requires exact artifact and chain parity. Both publishing
+CLIs refuse implicit overwrite and stage, verify, replace, and roll back their output sets.
+
+## 4. Reproducing Every Gate Locally
 
 ```powershell
 pip install -r requirements-dev.txt
@@ -32,5 +49,7 @@ python scripts/validate_corpus.py
 python scripts/validate_cohorts.py
 python -m algorithms.oncology_witnesses --verify --json
 python scripts/run_verified_loop.py --verify-replay --json
+python scripts/mine_paper_math.py --verify --json
+python scripts/run_paper_rsi.py --verify --json
 pytest -v --cache-clear
 ```

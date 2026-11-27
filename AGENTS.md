@@ -12,7 +12,7 @@ Oncology cure research engine (Hybrid D). Literature + systems design only. **No
 ## Ralph wake checklist
 
 ```powershell
-cd C:\dev\projects\cancer-research
+Set-Location (git rev-parse --show-toplevel)
 python scripts\ralph_tick.py
 # Exa/Web research NEXT_QUERIES → write $env:TEMP\cr_wakeN.py → append ≥3–5 sources
 # Update docs\hillclimb.md (unique ## Tick N) + design\gaps\cure-climb-board.md (EOF or unique wake header)
@@ -76,3 +76,4 @@ git push
 | Climb board (wake dossier) | `design/gaps/cure-climb-board.md` |
 | Cursor rule | `.cursor/rules/cancer-research-ralph.mdc` |
 | Tick loop | `scripts/start_ralph_loop.ps1` |
+| Local scientific skills | `.agents/skills/README.md` |

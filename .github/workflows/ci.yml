@@ -35,6 +35,10 @@ jobs:
         run: python -m algorithms.oncology_witnesses --verify
       - name: Trusted manifest & chained ledger replay
         run: python scripts/run_verified_loop.py --verify-replay
+      - name: Paper math problem queue replay
+        run: python scripts/mine_paper_math.py --verify --json
+      - name: Alternative-lens manuscript RSI replay
+        run: python scripts/run_paper_rsi.py --verify --json
 
   secret-scan:
     runs-on: ubuntu-latest

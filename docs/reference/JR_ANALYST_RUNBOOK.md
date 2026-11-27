@@ -17,7 +17,7 @@ It is **not** medical advice. It is **not** a place to invent trial outcomes or 
 ## First 15 minutes
 
 ```powershell
-cd C:\dev\projects\cancer-research
+Set-Location (git rev-parse --show-toplevel)
 pip install -r requirements-dev.txt
 python scripts\status.py
 python scripts\validate_corpus.py

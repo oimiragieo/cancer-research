@@ -1,0 +1,2047 @@
+{
+  "epistemic_tag": "MATHEMATICAL_HYPOTHESIS_ONLY",
+  "priority_formula": "clinical_leverage * mathematical_tractability * evidence_availability; components are integers 1..5 and evidence availability is capped at 5",
+  "problem_cards": [
+    {
+      "epistemic_tag": "MATHEMATICAL_HYPOTHESIS_ONLY",
+      "extracted_signals": [
+        {
+          "cohort_id": null,
+          "doi": "10.1158/1538-7445.am2026-ct103",
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "mrd_threshold",
+          "snippet": "\u2014 CAR-PRISM cilta-cel in HR-SMM complete cohort | Abstract CT103 \u2014 20/20 MRD-neg 10^-6 by mo2; 6 pts >18mo still MRD-neg; dose cut to 0.3e6 for NINTs; longer FU still required for cure claim. | CAR-T myeloma MRD curative",
+          "source_id": "aacr-2026-car-prism-ct103",
+          "url": "https://doi.org/10.1158/1538-7445.am2026-ct103"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "mrd_threshold",
+          "snippet": "risk smoldering myeloma \u2014 CAR-PRISM phase 2 | NCT05767359 \u2014 20 pts; 100% MRD-neg 10^-6 by mo2; no progression at median 15.3mo FU; early-disease cure hypothesis. | CAR-T myeloma MRD curative-intent",
+          "source_id": "car-prism-cilta-hr-smm-2026",
+          "url": "https://www.nature.com/articles/s41591-026-04365-y"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "mrd_threshold",
+          "snippet": "e): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). MRD!=cured; hema!=solid. | myeloma CAR-T MRD negative",
+          "source_id": "car-prism-mature-24mo-still-absent-wake29",
+          "url": "https://clinicaltrials.gov/study/NCT05767359"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1038/s41591-026-04365-y",
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "mrd_threshold",
+          "snippet": "hrough mo24 when reached; median FU 15.3mo | Peer Nat Med: all 20 HR-SMM MRD-neg 10^-6 by mo2; sustained at scheduled assessments incl mo24 when reached; median FU still 15.3mo; 6 pts >18mo in AACR; no progression/deaths",
+          "source_id": "car-prism-natmed-mrd-through-mo24-assessments",
+          "url": "https://doi.org/10.1038/s41591-026-04365-y"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "mrd_threshold",
+          "snippet": "easurable residual disease in hematologic malignancies \u2014 assay caveats | MRD is assay/timepoint/denominator-dependent \u2014 never collapse to binary cured. | MRD assay epistemics",
+          "source_id": "mrd-assay-honesty",
+          "url": "https://www.nature.com/articles/s41571-023-00733-7"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "mrd_threshold",
+          "snippet": "ssay/timepoint/denominator-dependent \u2014 never collapse to binary cured. | MRD assay epistemics",
+          "source_id": "mrd-assay-honesty",
+          "url": "https://www.nature.com/articles/s41571-023-00733-7"
+        },
+        {
+          "cohort_id": "car-prism-hrsmm-mrd",
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "sample_and_followup",
+          "snippet": "annot establish durable cure plateau. | 1e-6 NGS/NGF at month 2 | n=20 | follow-up 15.3 months | 2.0 months 1.0 raw_proportion 15.3 months 1.0 raw_proportion",
+          "source_id": "car-prism-cilta-hr-smm-2026",
+          "url": "https://www.nature.com/articles/s41591-026-04365-y"
+        },
+        {
+          "cohort_id": "car-prism-hrsmm-mrd",
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "sample_and_followup",
+          "snippet": "mo FU cannot establish durable cure plateau. | 1e-6 NGS/NGF at month 2 | n=20 | follow-up 15.3 months | 2.0 months 1.0 raw_proportion 15.3 months 1.0 raw_proportion",
+          "source_id": "car-prism-cilta-hr-smm-2026",
+          "url": "https://www.nature.com/articles/s41591-026-04365-y"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "sample_and_followup",
+          "snippet": "BSENT (wake #29) | CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, n=20, lastUpdatePosted 2026-03-12, hasResults=false): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). M",
+          "source_id": "car-prism-mature-24mo-still-absent-wake29",
+          "url": "https://clinicaltrials.gov/study/NCT05767359"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1200/JCO-25-00760",
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "sample_and_followup",
+          "snippet": "h Cilta-cel in CARTITUDE-1 RRMM | Jagannath et al. JCO 2025 (mFU 61.3mo, N=97): mOS 60.7mo; raw subset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg. | myeloma CAR-",
+          "source_id": "cartitude1-5yr-jco-2025",
+          "url": "https://doi.org/10.1200/JCO-25-00760"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "sample_and_followup",
+          "snippet": "irecTT-1 Ph2 talquetamab+teclistamab in true EMD myeloma | Peer NEJM Ph2 n=90 true EMD: ORR 79%; 12mo DOR among responders 64%; 12mo PFS 61%; 12mo OS 74%; mFU 12.6mo. Grade \u22653 AEs 76%; infection deaths noted. Hema progre",
+          "source_id": "redirectt1-nejm-2025-emd-ph2",
+          "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2514752"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1158/1538-7445.am2026-ct103",
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "survival_statistic",
+          "snippet": "CT103 \u2014 CAR-PRISM cilta-cel in HR-SMM complete cohort | Abstract CT103 \u2014 20/20 MRD-neg 10^-6 by mo2; 6 pts >18mo still MRD-neg; dose cut to 0.3e6 for NINTs; longer FU still required for cure claim. | CAR-T myeloma MRD cu",
+          "source_id": "aacr-2026-car-prism-ct103",
+          "url": "https://doi.org/10.1158/1538-7445.am2026-ct103"
+        }
+      ],
+      "falsification_criterion": "Reject the flag when assay sensitivity, denominator, timepoint, and mature multi-year OS or PFS are all available for the same cohort.",
+      "formal_math_question": "What residual-cell and regrowth ranges remain compatible with an MRD-negative assay result before mature OS or PFS is observed?",
+      "priority_components": {
+        "clinical_leverage": 5,
+        "evidence_availability": 5,
+        "mathematical_tractability": 5
+      },
+      "priority_score": 125,
+      "problem_class": "MRD_DETECTION_INVERSION",
+      "problem_id": "MATH-W05-MRD-INVERSION",
+      "provenance": {
+        "cohort_ids": [
+          "car-prism-hrsmm-mrd"
+        ],
+        "dois": [
+          "10.1038/s41591-026-04365-y",
+          "10.1158/1538-7445.am2026-ct103",
+          "10.1200/JCO-25-00760"
+        ],
+        "nct_ids": [
+          "NCT02003222",
+          "NCT05767359"
+        ],
+        "source_ids": [
+          "aacr-2026-car-prism-ct103",
+          "car-prism-24mo-dedicated-update-still-absent-wake5",
+          "car-prism-aacr-ct103-18mo-subset",
+          "car-prism-cilta-hr-smm-2026",
+          "car-prism-mature-24mo-still-absent-wake12",
+          "car-prism-mature-24mo-still-absent-wake16",
+          "car-prism-mature-24mo-still-absent-wake19",
+          "car-prism-mature-24mo-still-absent-wake23",
+          "car-prism-mature-24mo-still-absent-wake27",
+          "car-prism-mature-24mo-still-absent-wake29",
+          "car-prism-natmed-mrd-through-mo24-assessments",
+          "cartitude1-5yr-jco-2025",
+          "eliana-long-term",
+          "mrd-assay-honesty",
+          "nejm-2023-blinatumomab-e1910",
+          "redirectt1-nejm-2025-emd-ph2",
+          "wake8-bank"
+        ],
+        "urls": [
+          "https://clinicaltrials.gov/study/NCT04384484",
+          "https://clinicaltrials.gov/study/NCT05767359",
+          "https://doi.org/10.1038/s41591-026-04365-y",
+          "https://doi.org/10.1158/1538-7445.am2026-ct103",
+          "https://doi.org/10.1200/JCO-25-00760",
+          "https://www.nature.com/articles/s41571-023-00733-7",
+          "https://www.nature.com/articles/s41591-026-04365-y",
+          "https://www.nejm.org/doi/abs/10.1056/NEJMoa2514752",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa1709866",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2312948"
+        ]
+      },
+      "recommended_skills": [
+        "uncertainty-and-units",
+        "statistical-power",
+        "sympy"
+      ],
+      "signal_count": 17,
+      "status": "OPEN_MATH_PROBLEM",
+      "title": "MRD detection-limit inversion versus mature survival"
+    },
+    {
+      "epistemic_tag": "MATHEMATICAL_HYPOTHESIS_ONLY",
+      "extracted_signals": [
+        {
+          "cohort_id": null,
+          "doi": "10.1158/1538-7445.am2026-ct103",
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "mrd_threshold",
+          "snippet": "\u2014 CAR-PRISM cilta-cel in HR-SMM complete cohort | Abstract CT103 \u2014 20/20 MRD-neg 10^-6 by mo2; 6 pts >18mo still MRD-neg; dose cut to 0.3e6 for NINTs; longer FU still required for cure claim. | CAR-T myeloma MRD curative",
+          "source_id": "aacr-2026-car-prism-ct103",
+          "url": "https://doi.org/10.1158/1538-7445.am2026-ct103"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "mrd_threshold",
+          "snippet": "e): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). MRD!=cured; hema!=solid. | myeloma CAR-T MRD negative",
+          "source_id": "car-prism-mature-24mo-still-absent-wake29",
+          "url": "https://clinicaltrials.gov/study/NCT05767359"
+        },
+        {
+          "cohort_id": "bnt122-01-crc-terminated",
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT04486378",
+          "signal_type": "sample_and_followup",
+          "snippet": "hed as of 2026-11-27. | Signatera ctDNA-positive at enrollment | n=327 | follow-up 24.0 months |",
+          "source_id": "biontech-2026-crc-bnt122-terminated",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html"
+        },
+        {
+          "cohort_id": "bnt122-01-crc-terminated",
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT04486378",
+          "signal_type": "sample_and_followup",
+          "snippet": "unpublished as of 2026-11-27. | Signatera ctDNA-positive at enrollment | n=327 | follow-up 24.0 months |",
+          "source_id": "biontech-2026-crc-bnt122-terminated",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html"
+        },
+        {
+          "cohort_id": "car-prism-hrsmm-mrd",
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "sample_and_followup",
+          "snippet": "annot establish durable cure plateau. | 1e-6 NGS/NGF at month 2 | n=20 | follow-up 15.3 months | 2.0 months 1.0 raw_proportion 15.3 months 1.0 raw_proportion",
+          "source_id": "car-prism-cilta-hr-smm-2026",
+          "url": "https://www.nature.com/articles/s41591-026-04365-y"
+        },
+        {
+          "cohort_id": "car-prism-hrsmm-mrd",
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "sample_and_followup",
+          "snippet": "mo FU cannot establish durable cure plateau. | 1e-6 NGS/NGF at month 2 | n=20 | follow-up 15.3 months | 2.0 months 1.0 raw_proportion 15.3 months 1.0 raw_proportion",
+          "source_id": "car-prism-cilta-hr-smm-2026",
+          "url": "https://www.nature.com/articles/s41591-026-04365-y"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT05767359",
+          "signal_type": "sample_and_followup",
+          "snippet": "BSENT (wake #29) | CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, n=20, lastUpdatePosted 2026-03-12, hasResults=false): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). M",
+          "source_id": "car-prism-mature-24mo-still-absent-wake29",
+          "url": "https://clinicaltrials.gov/study/NCT05767359"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1200/JCO-25-00760",
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "sample_and_followup",
+          "snippet": "h Cilta-cel in CARTITUDE-1 RRMM | Jagannath et al. JCO 2025 (mFU 61.3mo, N=97): mOS 60.7mo; raw subset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg. | myeloma CAR-",
+          "source_id": "cartitude1-5yr-jco-2025",
+          "url": "https://doi.org/10.1200/JCO-25-00760"
+        },
+        {
+          "cohort_id": "cartitude1-ciltacel-rrmm-pfs",
+          "doi": "10.1200/JCO-25-00760",
+          "file_path": null,
+          "nct_id": "NCT03548207",
+          "signal_type": "sample_and_followup",
+          "snippet": "fitting. | 1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset | n=97 | follow-up 61.3 months | 12.0 months 0.77 km_estimate 27.0 months 0.55 km_estimate 36.0 months 0.475 km_estimate 60.0 months 0.33 raw_proporti",
+          "source_id": "cartitude1-5yr-jco-2025",
+          "url": "https://doi.org/10.1200/JCO-25-00760"
+        },
+        {
+          "cohort_id": "cartitude1-ciltacel-rrmm-pfs",
+          "doi": "10.1200/JCO-25-00760",
+          "file_path": null,
+          "nct_id": "NCT03548207",
+          "signal_type": "sample_and_followup",
+          "snippet": "g. | 1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset | n=97 | follow-up 61.3 months | 12.0 months 0.77 km_estimate 27.0 months 0.55 km_estimate 36.0 months 0.475 km_estimate 60.0 months 0.33 raw_proportion",
+          "source_id": "cartitude1-5yr-jco-2025",
+          "url": "https://doi.org/10.1200/JCO-25-00760"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT01844505",
+          "signal_type": "sample_and_followup",
+          "snippet": "anced Melanoma (CheckMate 067) | Final 10-yr CheckMate 067 (NCT01844505, N=945): 10-yr OS 43% Nivo+Ipi (mOS 71.9mo), 37% Nivo (mOS 36.9mo), 19% Ipi (mOS 19.9mo); landmark Nivo+Ipi OS 73% (1y), 58% (3y), 52% (5y), 49% (6.",
+          "source_id": "checkmate067-10yr-nejm-2024",
+          "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": "NCT04384484",
+          "signal_type": "sample_and_followup",
+          "snippet": "NCT04384484 LOTIS-5 Lonca-R vs R-GemOx DLBCL | Ph3 Active not recruiting n=440; primary completion ~Mar 2026; topline PFS HR 0.73 \u2014 full manuscript/KM still absent as of wake. | ADC DLBCL Ph3 NCT",
+          "source_id": "ctgov-nct04384484-lotis5",
+          "url": "https://clinicaltrials.gov/study/NCT04384484"
+        }
+      ],
+      "falsification_criterion": "Reject the flag if at least four independent KM points over at least 36 months identify the tail and raw proportions are not treated as KM estimates.",
+      "formal_math_question": "Which cure-fraction and no-cure survival models remain observationally indistinguishable under the available KM landmarks and follow-up horizon?",
+      "priority_components": {
+        "clinical_leverage": 5,
+        "evidence_availability": 5,
+        "mathematical_tractability": 4
+      },
+      "priority_score": 100,
+      "problem_class": "IDENTIFIABILITY_LANDMARK_GAP",
+      "problem_id": "MATH-W06-IDENTIFIABILITY",
+      "provenance": {
+        "cohort_ids": [
+          "bnt122-01-crc-terminated",
+          "car-prism-hrsmm-mrd",
+          "cartitude1-ciltacel-rrmm-pfs",
+          "e1910-blina-all-os",
+          "eliana-tisacel-all-efs",
+          "euroski-cml-tfr",
+          "keynote522-tnbc-pembro-efs",
+          "lotis5-dlbcl-loncar-pfs",
+          "prodige24-pdac-gem-dfs",
+          "prodige24-pdac-mffx-dfs",
+          "redirectt1-ph1b-taltect-pfs",
+          "satricel-ct041-st01-gastric-os",
+          "satricel-esmo2026-1056p-adjuvant-dfs",
+          "tg4050-hnscc-ph1-dfs",
+          "zuma1-axicel-lbcl-os"
+        ],
+        "dois": [
+          "10.1001/jamaoncol.2022.3829",
+          "10.1016/j.annonc.2026.08.1241",
+          "10.1038/s41467-026-76667-1",
+          "10.1056/NEJMoa2409932",
+          "10.1158/1538-7445.am2026-ct103",
+          "10.1182/blood.2022018893",
+          "10.1200/JCO-25-00760",
+          "10.1200/JCO.22.00642",
+          "10.1200/jco.2025.43.16_suppl.4003",
+          "10.1200/jco.2026.44.16_suppl.2557",
+          "10.3324/haematol.2026.s2.14054",
+          "10.64898/2026.01.06.25342687"
+        ],
+        "nct_ids": [
+          "NCT01526135",
+          "NCT01596114",
+          "NCT01844505",
+          "NCT02003222",
+          "NCT02348216",
+          "NCT02435849",
+          "NCT03036488",
+          "NCT03548207",
+          "NCT04183166",
+          "NCT04384484",
+          "NCT04486378",
+          "NCT04581473",
+          "NCT04586426",
+          "NCT05767359",
+          "NCT06208150",
+          "NCT06857786",
+          "NCT07066995",
+          "NCT07652242"
+        ],
+        "source_ids": [
+          "aacr-2026-car-prism-ct103",
+          "biontech-2026-crc-bnt122-terminated",
+          "car-prism-aacr-ct103-18mo-subset",
+          "car-prism-cilta-hr-smm-2026",
+          "car-prism-mature-24mo-still-absent-wake29",
+          "cartitude1-5yr-jco-2025",
+          "checkmate067-10yr-nejm-2024",
+          "ctgov-nct04384484-lotis5",
+          "ctgov-nct06208150-monumental6",
+          "eliana-3yr-jco-2023",
+          "euroski-final-jco-2024",
+          "haematol-2026-redirectt1-ph1b-3yr",
+          "jco-2025-satri-cel-ct041",
+          "keynote522-5yr-nejm-2024",
+          "lancet-2025-satri-cel-ct041",
+          "lotis5-ash2026-abstract920-scheduled-wake29",
+          "lotis5-peer-reviewed-manuscript-still-absent-wake4",
+          "lotis5-press-topline-jun2026",
+          "lotis5-zynlonta-2026",
+          "monumental6-ash2026-abstract0426-scheduled-wake29",
+          "monumental6-congress-km-still-absent-wake4",
+          "monumental6-km-still-absent-wake7",
+          "monumental6-tec-tal-2026",
+          "nejm-2023-blinatumomab-e1910",
+          "prodige24-5yr-jamaoncol-2022",
+          "satri-cel-asco2026-1l-sequential-ltfu-n5",
+          "satri-cel-esmo2026-1056p-adjuvant-annonc",
+          "tg4050-hnsc-randomized-ph1-adjuvant-2026",
+          "tg4050-natcomm-2026-adjuvant-hnscc",
+          "tnbc-neoantigen-randomized-os-absent-wake30",
+          "wake28-bank",
+          "zuma1-5yr-blood-2023"
+        ],
+        "urls": [
+          "https://acir.org/weekly-digests/2026/march/neoantigen-vaccination-boosts-long-lasting-t-cell-responses-in-tnbc",
+          "https://ascopubs.org/doi/10.1200/JCO.23.01647",
+          "https://clinicaltrials.gov/study/NCT04384484",
+          "https://clinicaltrials.gov/study/NCT05767359",
+          "https://clinicaltrials.gov/study/NCT06208150",
+          "https://doi.org/10.1001/jamaoncol.2022.3829",
+          "https://doi.org/10.1016/j.annonc.2026.08.1241",
+          "https://doi.org/10.1038/s41467-026-76667-1",
+          "https://doi.org/10.1056/NEJMoa2409932",
+          "https://doi.org/10.1158/1538-7445.am2026-ct103",
+          "https://doi.org/10.1182/blood.2022018893",
+          "https://doi.org/10.1200/JCO-25-00760",
+          "https://doi.org/10.1200/JCO.22.00642",
+          "https://doi.org/10.1200/jco.2025.43.16_suppl.4003",
+          "https://doi.org/10.1200/jco.2026.44.16_suppl.2557",
+          "https://doi.org/10.3324/haematol.2026.s2.14054",
+          "https://doi.org/10.64898/2026.01.06.25342687",
+          "https://ir.adctherapeutics.com/2026-06-03-ADC-Therapeutics-Announces-Results-From-LOTIS-5-Phase-3-Confirmatory-Clinical-Trial-of-ZYNLONTA-R-in-Combination-with-Rituximab-in-Relapsed-or-Refractory-Diffuse-Large-B-Cell-Lymphoma",
+          "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html",
+          "https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026",
+          "https://www.nature.com/articles/s41591-026-04365-y",
+          "https://www.nejm.org/doi/10.1056/NEJMoa2407417",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2312948",
+          "https://www.prnewswire.com/news-releases/tecvayli--talvey-reduced-the-risk-of-disease-progression-or-death-by-89-and-the-risk-of-death-by-62-in-earlier-line-relapsedrefractory-multiple-myeloma-302833309.html",
+          "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl",
+          "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+        ]
+      },
+      "recommended_skills": [
+        "scikit-survival",
+        "statistical-power",
+        "sympy"
+      ],
+      "signal_count": 99,
+      "status": "OPEN_MATH_PROBLEM",
+      "title": "Survival-tail identifiability below the landmark floor"
+    },
+    {
+      "epistemic_tag": "MATHEMATICAL_HYPOTHESIS_ONLY",
+      "extracted_signals": [
+        {
+          "cohort_id": null,
+          "doi": "10.1093/neuonc/noag189.562",
+          "file_path": null,
+          "nct_id": "NCT06816927",
+          "signal_type": "sample_and_followup",
+          "snippet": "Neuro-Oncology SNO 2026 abstract (Nov 1, 2026) + CT.gov v2 (RECRUITING, n=92, lastUpdatePosted 2026-09-17, hasResults=false): perioperative nivo+relatlimab 8-14d pre-resection in ndGBM with Stage 1 safety/biologic run-in",
+          "source_id": "giant-sno2026-neuroonc-immune-remodeling",
+          "url": "https://doi.org/10.1093/neuonc/noag189.562"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1093/neuonc/noag189.562",
+          "file_path": null,
+          "nct_id": "NCT06816927",
+          "signal_type": "sample_and_followup",
+          "snippet": "tlimab 8-14d pre-resection in ndGBM with Stage 1 safety/biologic run-in (n=6-12); formal Stage 1 go/no-go and efficacy OS/PFS still ABSENT. | GBM IO neoadjuvant TME",
+          "source_id": "giant-sno2026-neuroonc-immune-remodeling",
+          "url": "https://doi.org/10.1093/neuonc/noag189.562"
+        },
+        {
+          "cohort_id": null,
+          "doi": null,
+          "file_path": null,
+          "nct_id": null,
+          "signal_type": "sample_and_followup",
+          "snippet": "lized mRNA vaccines evoke durable T cell immunity in adjuvant TNBC | Ph1 n=14 early TNBC; durable T-cell responses; 11 relapse-free up to 6y; 3 recurred \u2014 not metastatic cure trial. | TNBC vaccine neoantigen",
+          "source_id": "nature-2025-tnbc-mrna-vaccine",
+          "url": "https://www.nature.com/articles/s41586-025-10004-2"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1016/j.annonc.2026.08.1241",
+          "file_path": null,
+          "nct_id": "NCT06857786",
+          "signal_type": "sample_and_followup",
+          "snippet": "ESMO 2026 1056P embargo lifted (Ann Oncol Nov 2026; cutoff 2026-09-14): n=10 post-D2 R0 (y)pT4aN+/T4bNany G/GEJC infused (90% diffuse, 70% signet-ring); 0/10 recurrences, 12mo DFS 100% (7>12mo, 5>18mo, 2>21mo; mDFS NR); ",
+          "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+          "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1038/s41467-026-76667-1",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "sample_and_followup",
+          "snippet": "at >3yr (41mo mFU) vs 3/16 observation; Phase 2 randomization complete (n=38, 2yr DFS primary expected Q1 2028). Small-n Ph1 != confirmatory cure. | vaccine neoantigen HNSCC adjuvant solid",
+          "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+          "url": "https://doi.org/10.1038/s41467-026-76667-1"
+        },
+        {
+          "cohort_id": "tg4050-hnscc-ph1-dfs",
+          "doi": "10.1038/s41467-026-76667-1",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "sample_and_followup",
+          "snippet": "_neoantigen_vaccine | DFS | TG4050 Ph1 adjuvant HNSCC (Nat Commun 2026): n=16 Phase 1 exploratory cohort underpowered for confirmatory plateau. | None | n=16 | follow-up 41.0 months | 24.0 months 1.0 raw_proportion 36.0 ",
+          "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+          "url": "https://doi.org/10.1038/s41467-026-76667-1"
+        },
+        {
+          "cohort_id": "tg4050-hnscc-ph1-dfs",
+          "doi": "10.1038/s41467-026-76667-1",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "sample_and_followup",
+          "snippet": "ase 1 exploratory cohort underpowered for confirmatory plateau. | None | n=16 | follow-up 41.0 months | 24.0 months 1.0 raw_proportion 36.0 months 1.0 raw_proportion",
+          "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+          "url": "https://doi.org/10.1038/s41467-026-76667-1"
+        },
+        {
+          "cohort_id": "tg4050-hnscc-ph1-dfs",
+          "doi": "10.1038/s41467-026-76667-1",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "sample_and_followup",
+          "snippet": "xploratory cohort underpowered for confirmatory plateau. | None | n=16 | follow-up 41.0 months | 24.0 months 1.0 raw_proportion 36.0 months 1.0 raw_proportion",
+          "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+          "url": "https://doi.org/10.1038/s41467-026-76667-1"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1016/j.annonc.2026.08.1241",
+          "file_path": null,
+          "nct_id": "NCT06857786",
+          "signal_type": "survival_statistic",
+          "snippet": "t-D2 R0 (y)pT4aN+/T4bNany G/GEJC infused (90% diffuse, 70% signet-ring); 0/10 recurrences, 12mo DFS 100% (7>12mo, 5>18mo, 2>21mo; mDFS NR); Gr1-2 CRS 80%, 0% ICANS. Uncontrolled small-n short-FU signal -- NOT a cure plat",
+          "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+          "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.64898/2026.01.06.25342687",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "survival_statistic",
+          "snippet": "ndomized Ph1 NCT04183166: immediate TG4050 0/16 relapses at mFU ~30mo vs 3/16 delayed-observation arm. Small-n Ph1 signal \u2014 NOT a confirmatory cure plateau. | neoantigen vaccine HNSCC adjuvant solid",
+          "source_id": "tg4050-hnsc-randomized-ph1-adjuvant-2026",
+          "url": "https://doi.org/10.64898/2026.01.06.25342687"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.64898/2026.01.06.25342687",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "survival_statistic",
+          "snippet": "omized Ph1 adjuvant HNSCC | Randomized Ph1 NCT04183166: immediate TG4050 0/16 relapses at mFU ~30mo vs 3/16 delayed-observation arm. Small-n Ph1 signal \u2014 NOT a confirmatory cure plateau. | neoantigen vaccine HNSCC adjuva",
+          "source_id": "tg4050-hnsc-randomized-ph1-adjuvant-2026",
+          "url": "https://doi.org/10.64898/2026.01.06.25342687"
+        },
+        {
+          "cohort_id": null,
+          "doi": "10.1038/s41467-026-76667-1",
+          "file_path": null,
+          "nct_id": "NCT04183166",
+          "signal_type": "survival_statistic",
+          "snippet": "FU (NEC/Transgene Sep 2026): Ph1 adjuvant HPV-neg HNSCC immediate TG4050 0/16 relapses at >3yr (41mo mFU) vs 3/16 observation; Phase 2 randomization complete (n=38, 2yr DFS primary expected Q1 2028). Small-n Ph1 != confi",
+          "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+          "url": "https://doi.org/10.1038/s41467-026-76667-1"
+        }
+      ],
+      "falsification_criterion": "Reject the flag if burden-stratified data show no TME or exhaustion interaction and the adjuvant-versus-bulky contrast disappears.",
+      "formal_math_question": "Can a burden-dependent priming-versus-exhaustion model explain divergent solid-tumor immune signals without extrapolating hematologic doses?",
+      "priority_components": {
+        "clinical_leverage": 5,
+        "evidence_availability": 5,
+        "mathematical_tractability": 3
+      },
+      "priority_score": 75,
+      "problem_class": "TME_BARRIER_IMMUNE_EXHAUSTION",
+      "problem_id": "MATH-W04-TME-BARRIER",
+      "provenance": {
+        "cohort_ids": [
+          "tg4050-hnscc-ph1-dfs"
+        ],
+        "dois": [
+          "10.1016/j.annonc.2026.08.1241",
+          "10.1038/s41467-026-76667-1",
+          "10.1093/neuonc/noag189.562",
+          "10.64898/2026.01.06.25342687"
+        ],
+        "nct_ids": [
+          "NCT04183166",
+          "NCT05911217",
+          "NCT06816927",
+          "NCT06857786"
+        ],
+        "source_ids": [
+          "car-t-solid-review-2024",
+          "cartitude4-earlier-line",
+          "ctgov-nct05911217-satri-pdac-adjuvant",
+          "ctgov-nct06857786-satri-adjuvant",
+          "einhorn-gct-curative",
+          "gbm-immune-privilege",
+          "giant-sno2026-neuroonc-immune-remodeling",
+          "nature-2025-tnbc-mrna-vaccine",
+          "nature-med-2025-gbm-neoadjuvant-triplet",
+          "nct05911217-satri-pdac-adjuvant-still-recruiting",
+          "nct06857786-satri-adjuvant-not-yet-recruiting",
+          "nejm-2018-cd19-cart-all-longterm",
+          "satri-cel-esmo2026-1056p-adjuvant-annonc",
+          "tg4050-hnsc-randomized-ph1-adjuvant-2026",
+          "tg4050-natcomm-2026-adjuvant-hnscc",
+          "tme-exclusion-review"
+        ],
+        "urls": [
+          "https://clinicaltrials.gov/study/NCT05911217",
+          "https://clinicaltrials.gov/study/NCT06857786",
+          "https://doi.org/10.1016/j.annonc.2026.08.1241",
+          "https://doi.org/10.1038/s41467-026-76667-1",
+          "https://doi.org/10.1093/neuonc/noag189.562",
+          "https://doi.org/10.64898/2026.01.06.25342687",
+          "https://pubmed.ncbi.nlm.nih.gov/2429245/",
+          "https://www.nature.com/articles/s41568-023-00552-y",
+          "https://www.nature.com/articles/s41571-020-00455-z",
+          "https://www.nature.com/articles/s41571-024-00870-6",
+          "https://www.nature.com/articles/s41586-025-10004-2",
+          "https://www.nature.com/articles/s41591-025-03512-1",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa1709919",
+          "https://www.nejm.org/doi/full/10.1056/NEJMoa2303379"
+        ]
+      },
+      "recommended_skills": [
+        "arbor",
+        "depmap",
+        "uncertainty-and-units"
+      ],
+      "signal_count": 13,
+      "status": "OPEN_MATH_PROBLEM",
+      "title": "TME barrier and immune-exhaustion burden wall"
+    },
+    {
+      "epistemic_tag": "MATHEMATICAL_HYPOTHESIS_ONLY",
+      "extracted_signals": [],
+      "falsification_criterion": "Reject the flag if measured clonal escape and target-dependence data exclude a burden or cross-resistance contribution within stated uncertainty.",
+      "formal_math_question": "How do initial burden, per-cell escape probability, and cross-resistance correlation bound failure for one or two targets?",
+      "priority_components": {
+        "clinical_leverage": 5,
+        "evidence_availability": 1,
+        "mathematical_tractability": 4
+      },
+      "priority_score": 20,
+      "problem_class": "BULKY_ESCAPE_CROSS_RESISTANCE",
+      "problem_id": "MATH-W02-W03-ESCAPE",
+      "provenance": {
+        "cohort_ids": [],
+        "dois": [],
+        "nct_ids": [],
+        "source_ids": [
+          "antigen-escape-cart"
+        ],
+        "urls": [
+          "https://www.nature.com/articles/s41571-020-0427-6"
+        ]
+      },
+      "recommended_skills": [
+        "sympy",
+        "depmap",
+        "statistical-power"
+      ],
+      "signal_count": 0,
+      "status": "OPEN_MATH_PROBLEM",
+      "title": "Burden-scaled escape under correlated target resistance"
+    }
+  ],
+  "problem_count": 4,
+  "record_count": 233,
+  "scan_kind": "repository",
+  "schema_version": 1,
+  "signal_count": 136,
+  "signals": [
+    {
+      "cohort_id": null,
+      "doi": "10.1158/1538-7445.am2026-ct103",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "mrd_threshold",
+      "snippet": "\u2014 CAR-PRISM cilta-cel in HR-SMM complete cohort | Abstract CT103 \u2014 20/20 MRD-neg 10^-6 by mo2; 6 pts >18mo still MRD-neg; dose cut to 0.3e6 for NINTs; longer FU still required for cure claim. | CAR-T myeloma MRD curative",
+      "source_id": "aacr-2026-car-prism-ct103",
+      "url": "https://doi.org/10.1158/1538-7445.am2026-ct103"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05767359",
+      "signal_type": "mrd_threshold",
+      "snippet": "risk smoldering myeloma \u2014 CAR-PRISM phase 2 | NCT05767359 \u2014 20 pts; 100% MRD-neg 10^-6 by mo2; no progression at median 15.3mo FU; early-disease cure hypothesis. | CAR-T myeloma MRD curative-intent",
+      "source_id": "car-prism-cilta-hr-smm-2026",
+      "url": "https://www.nature.com/articles/s41591-026-04365-y"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05767359",
+      "signal_type": "mrd_threshold",
+      "snippet": "e): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). MRD!=cured; hema!=solid. | myeloma CAR-T MRD negative",
+      "source_id": "car-prism-mature-24mo-still-absent-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT05767359"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1038/s41591-026-04365-y",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "mrd_threshold",
+      "snippet": "hrough mo24 when reached; median FU 15.3mo | Peer Nat Med: all 20 HR-SMM MRD-neg 10^-6 by mo2; sustained at scheduled assessments incl mo24 when reached; median FU still 15.3mo; 6 pts >18mo in AACR; no progression/deaths",
+      "source_id": "car-prism-natmed-mrd-through-mo24-assessments",
+      "url": "https://doi.org/10.1038/s41591-026-04365-y"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "mrd_threshold",
+      "snippet": "easurable residual disease in hematologic malignancies \u2014 assay caveats | MRD is assay/timepoint/denominator-dependent \u2014 never collapse to binary cured. | MRD assay epistemics",
+      "source_id": "mrd-assay-honesty",
+      "url": "https://www.nature.com/articles/s41571-023-00733-7"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "mrd_threshold",
+      "snippet": "ssay/timepoint/denominator-dependent \u2014 never collapse to binary cured. | MRD assay epistemics",
+      "source_id": "mrd-assay-honesty",
+      "url": "https://www.nature.com/articles/s41571-023-00733-7"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "ial after 1L G/GEJ long-term FU (press) | Press on CT041-CG4006 Cohort 3 n=5 after 1L; >4.5y FU claimed \u2014 press\u2260peer tables; tiny n; bank medium pending poster/paper. | CAR-T gastric earlier-line press",
+      "source_id": "asco2026-satri-1l-sequential-press",
+      "url": "https://www.prnewswire.com/news-releases/long-term-follow-up-results-of-carsgens-satri-cel-as-sequential-therapy-after-first-line-treatment-for-gastric-cancer-presented-at-the-2026-asco-annual-meeting-302785542.html"
+    },
+    {
+      "cohort_id": "bnt122-01-crc-terminated",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04486378",
+      "signal_type": "sample_and_followup",
+      "snippet": "hed as of 2026-11-27. | Signatera ctDNA-positive at enrollment | n=327 | follow-up 24.0 months |",
+      "source_id": "biontech-2026-crc-bnt122-terminated",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html"
+    },
+    {
+      "cohort_id": "bnt122-01-crc-terminated",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04486378",
+      "signal_type": "sample_and_followup",
+      "snippet": "unpublished as of 2026-11-27. | Signatera ctDNA-positive at enrollment | n=327 | follow-up 24.0 months |",
+      "source_id": "biontech-2026-crc-bnt122-terminated",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04486378",
+      "signal_type": "sample_and_followup",
+      "snippet": "BSENT (wake #30) | CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, n=327, lastUpdatePosted 2026-10-07, primaryCompletion 2026-11, hasResults=false): full DSMB OS tables remain unpublished. Adjacency filter preserve",
+      "source_id": "bnt122-01-dsmb-os-tables-absent-wake30",
+      "url": "https://clinicaltrials.gov/study/NCT04486378"
+    },
+    {
+      "cohort_id": "car-prism-hrsmm-mrd",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05767359",
+      "signal_type": "sample_and_followup",
+      "snippet": "annot establish durable cure plateau. | 1e-6 NGS/NGF at month 2 | n=20 | follow-up 15.3 months | 2.0 months 1.0 raw_proportion 15.3 months 1.0 raw_proportion",
+      "source_id": "car-prism-cilta-hr-smm-2026",
+      "url": "https://www.nature.com/articles/s41591-026-04365-y"
+    },
+    {
+      "cohort_id": "car-prism-hrsmm-mrd",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05767359",
+      "signal_type": "sample_and_followup",
+      "snippet": "mo FU cannot establish durable cure plateau. | 1e-6 NGS/NGF at month 2 | n=20 | follow-up 15.3 months | 2.0 months 1.0 raw_proportion 15.3 months 1.0 raw_proportion",
+      "source_id": "car-prism-cilta-hr-smm-2026",
+      "url": "https://www.nature.com/articles/s41591-026-04365-y"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05767359",
+      "signal_type": "sample_and_followup",
+      "snippet": "BSENT (wake #29) | CT.gov v2 verified 2026-11-27 (ACTIVE_NOT_RECRUITING, n=20, lastUpdatePosted 2026-03-12, hasResults=false): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). M",
+      "source_id": "car-prism-mature-24mo-still-absent-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT05767359"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05911217",
+      "signal_type": "sample_and_followup",
+      "snippet": "NCT06857786 / NCT07179484 earlier-line/peri-op pipeline reiterated; ASCO n=5 LTFU restated. Press\u2260peer Results from IITs. | CLDN18.2 CAR-T gastric earlier-line press-neq-peer",
+      "source_id": "carsgen-2026-interim-satri-earlier-line-pipeline",
+      "url": "https://www.prnewswire.com/news-releases/carsgen-therapeutics-announces-2026-interim-results-302854149.html"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "h Cilta-cel in CARTITUDE-1 RRMM | Jagannath et al. JCO 2025 (mFU 61.3mo, N=97): mOS 60.7mo; raw subset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg. | myeloma CAR-",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": "cartitude1-ciltacel-rrmm-pfs",
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": "NCT03548207",
+      "signal_type": "sample_and_followup",
+      "snippet": "fitting. | 1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset | n=97 | follow-up 61.3 months | 12.0 months 0.77 km_estimate 27.0 months 0.55 km_estimate 36.0 months 0.475 km_estimate 60.0 months 0.33 raw_proporti",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": "cartitude1-ciltacel-rrmm-pfs",
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": "NCT03548207",
+      "signal_type": "sample_and_followup",
+      "snippet": "g. | 1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset | n=97 | follow-up 61.3 months | 12.0 months 0.77 km_estimate 27.0 months 0.55 km_estimate 36.0 months 0.475 km_estimate 60.0 months 0.33 raw_proportion",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01844505",
+      "signal_type": "sample_and_followup",
+      "snippet": "anced Melanoma (CheckMate 067) | Final 10-yr CheckMate 067 (NCT01844505, N=945): 10-yr OS 43% Nivo+Ipi (mOS 71.9mo), 37% Nivo (mOS 36.9mo), 19% Ipi (mOS 19.9mo); landmark Nivo+Ipi OS 73% (1y), 58% (3y), 52% (5y), 49% (6.",
+      "source_id": "checkmate067-10yr-nejm-2024",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+    },
+    {
+      "cohort_id": "checkmate067-nivo-ipi-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01844505",
+      "signal_type": "sample_and_followup",
+      "snippet": "Nivo+Ipi arm (NEJM 2019 5-yr & NEJM 2024 10-yr final analysis). | None | n=314 | follow-up 120.0 months | 12.0 months 0.73 km_estimate 36.0 months 0.58 km_estimate 60.0 months 0.52 km_estimate 78.0 months 0.49 km_estimat",
+      "source_id": "checkmate067-10yr-nejm-2024",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+    },
+    {
+      "cohort_id": "checkmate067-nivo-ipi-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01844505",
+      "signal_type": "sample_and_followup",
+      "snippet": "arm (NEJM 2019 5-yr & NEJM 2024 10-yr final analysis). | None | n=314 | follow-up 120.0 months | 12.0 months 0.73 km_estimate 36.0 months 0.58 km_estimate 60.0 months 0.52 km_estimate 78.0 months 0.49 km_estimate 120.0 m",
+      "source_id": "checkmate067-10yr-nejm-2024",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "sample_and_followup",
+      "snippet": "NCT04384484 LOTIS-5 Lonca-R vs R-GemOx DLBCL | Ph3 Active not recruiting n=440; primary completion ~Mar 2026; topline PFS HR 0.73 \u2014 full manuscript/KM still absent as of wake. | ADC DLBCL Ph3 NCT",
+      "source_id": "ctgov-nct04384484-lotis5",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO.22.00642",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "cleucel in Pediatric/YA R/R B-ALL | Laetsch et al. JCO 2023 (mFU 38.8mo, N=79): mEFS 24mo, 3y EFS 44% (95% CI 31-57%), 3y OS 63% (95% CI 51-73%), 3y RFS 52% censored. | ALL CAR-T CD19 long-term-fu",
+      "source_id": "eliana-3yr-jco-2023",
+      "url": "https://doi.org/10.1200/JCO.22.00642"
+    },
+    {
+      "cohort_id": "eliana-tisacel-all-efs",
+      "doi": "10.1200/JCO.22.00642",
+      "file_path": null,
+      "nct_id": "NCT02435849",
+      "signal_type": "sample_and_followup",
+      "snippet": "FS | ELIANA 3-yr update (Laetsch et al., JCO 2023, mFU 38.8mo). | None | n=79 | follow-up 38.8 months | 24.0 months 0.5 km_median 36.0 months 0.44 km_estimate",
+      "source_id": "eliana-3yr-jco-2023",
+      "url": "https://doi.org/10.1200/JCO.22.00642"
+    },
+    {
+      "cohort_id": "eliana-tisacel-all-efs",
+      "doi": "10.1200/JCO.22.00642",
+      "file_path": null,
+      "nct_id": "NCT02435849",
+      "signal_type": "sample_and_followup",
+      "snippet": "IANA 3-yr update (Laetsch et al., JCO 2023, mFU 38.8mo). | None | n=79 | follow-up 38.8 months | 24.0 months 0.5 km_median 36.0 months 0.44 km_estimate",
+      "source_id": "eliana-3yr-jco-2023",
+      "url": "https://doi.org/10.1200/JCO.22.00642"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "ibitor Trial (EURO-SKI) Final Analysis in CML | EURO-SKI final analysis (N=728): molecular recurrence-free survival (MMR) 61% at 6mo (434/728) and 46% at 36mo (309/678), showing sharp early relapse then durable functiona",
+      "source_id": "euroski-final-jco-2024",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01647"
+    },
+    {
+      "cohort_id": "euroski-cml-tfr",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01596114",
+      "signal_type": "sample_and_followup",
+      "snippet": "cml | tki_tfr | TFR | EURO-SKI final analysis (JCO 2024, N=728); 2 landmarks insufficient for 3-param parametric cure fit. | BCR-ABL1 <= 0.1% IS (MMR) | n=728 | follow-up 36.0 months | 6.0 months 0.61 raw_pro",
+      "source_id": "euroski-final-jco-2024",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01647"
+    },
+    {
+      "cohort_id": "euroski-cml-tfr",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01596114",
+      "signal_type": "sample_and_followup",
+      "snippet": "t for 3-param parametric cure fit. | BCR-ABL1 <= 0.1% IS (MMR) | n=728 | follow-up 36.0 months | 6.0 months 0.61 raw_proportion 36.0 months 0.46 raw_proportion",
+      "source_id": "euroski-final-jco-2024",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01647"
+    },
+    {
+      "cohort_id": "euroski-cml-tfr",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01596114",
+      "signal_type": "sample_and_followup",
+      "snippet": "ufficient for 3-param parametric cure fit. | BCR-ABL1 <= 0.1% IS (MMR) | n=728 | follow-up 36.0 months | 6.0 months 0.61 raw_proportion 36.0 months 0.46 raw_proportion",
+      "source_id": "euroski-final-jco-2024",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01647"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1038/s43018-026-01194-3",
+      "file_path": null,
+      "nct_id": "NCT07104682",
+      "signal_type": "sample_and_followup",
+      "snippet": "Nature Cancer \u2014 GPNMB-directed GCAR1 CAR-T in ASPS (n=1 interim) | Nat Cancer 2026: GCAR1 against GPNMB in MiT/TFE fusion tumors; FIH NCT07104682 n=1 interim SD up to ~3mo + nontarget lesion resolution",
+      "source_id": "gcar1-gpnmb-asps-natcancer-2026",
+      "url": "https://doi.org/10.1038/s43018-026-01194-3"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1038/s43018-026-01194-3",
+      "file_path": null,
+      "nct_id": "NCT07104682",
+      "signal_type": "sample_and_followup",
+      "snippet": "ncer 2026: GCAR1 against GPNMB in MiT/TFE fusion tumors; FIH NCT07104682 n=1 interim SD up to ~3mo + nontarget lesion resolution. Proof-of-concept only \u2014 NOT a cure plateau. | solid CAR-T ASPS fusion GPNMB",
+      "source_id": "gcar1-gpnmb-asps-natcancer-2026",
+      "url": "https://doi.org/10.1038/s43018-026-01194-3"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1093/neuonc/noag189.562",
+      "file_path": null,
+      "nct_id": "NCT06816927",
+      "signal_type": "sample_and_followup",
+      "snippet": "Neuro-Oncology SNO 2026 abstract (Nov 1, 2026) + CT.gov v2 (RECRUITING, n=92, lastUpdatePosted 2026-09-17, hasResults=false): perioperative nivo+relatlimab 8-14d pre-resection in ndGBM with Stage 1 safety/biologic run-in",
+      "source_id": "giant-sno2026-neuroonc-immune-remodeling",
+      "url": "https://doi.org/10.1093/neuonc/noag189.562"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1093/neuonc/noag189.562",
+      "file_path": null,
+      "nct_id": "NCT06816927",
+      "signal_type": "sample_and_followup",
+      "snippet": "tlimab 8-14d pre-resection in ndGBM with Stage 1 safety/biologic run-in (n=6-12); formal Stage 1 go/no-go and efficacy OS/PFS still ABSENT. | GBM IO neoadjuvant TME",
+      "source_id": "giant-sno2026-neuroonc-immune-remodeling",
+      "url": "https://doi.org/10.1093/neuonc/noag189.562"
+    },
+    {
+      "cohort_id": "redirectt1-ph1b-taltect-pfs",
+      "doi": "10.3324/haematol.2026.s2.14054",
+      "file_path": null,
+      "nct_id": "NCT04586426",
+      "signal_type": "sample_and_followup",
+      "snippet": "38); single published landmark -> parametric pi unidentifiable. | None | n=44 | follow-up 36.2 months | 36.0 months 0.579 km_estimate",
+      "source_id": "haematol-2026-redirectt1-ph1b-3yr",
+      "url": "https://doi.org/10.3324/haematol.2026.s2.14054"
+    },
+    {
+      "cohort_id": "redirectt1-ph1b-taltect-pfs",
+      "doi": "10.3324/haematol.2026.s2.14054",
+      "file_path": null,
+      "nct_id": "NCT04586426",
+      "signal_type": "sample_and_followup",
+      "snippet": "ngle published landmark -> parametric pi unidentifiable. | None | n=44 | follow-up 36.2 months | 36.0 months 0.579 km_estimate",
+      "source_id": "haematol-2026-redirectt1-ph1b-3yr",
+      "url": "https://doi.org/10.3324/haematol.2026.s2.14054"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05968326",
+      "signal_type": "sample_and_followup",
+      "snippet": "ePosted 2026-09-09): status flipped RECRUITING -> ACTIVE_NOT_RECRUITING (n=260, primaryCompletion 2031-01-01, hasResults=false). Unaffected by BNT122-01 CRC stop; interim DFS/OS Results remain ABSENT. | vaccine PDAC nega",
+      "source_id": "imcode003-active-not-recruiting-dfs-absent-wake28",
+      "url": "https://clinicaltrials.gov/study/NCT05968326"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1056/NEJMoa2409932",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "rly-Stage TNBC (KEYNOTE-522 5-yr) | Schmid et al. NEJM 2024 (mFU 75.1mo, N=1174): 5y OS 86.6% vs 81.7% (HR 0.66, P=0.002); 5y EFS 81.2% vs 72.2% (HR 0.65). | TNBC CPI neoadjuvant phase3 long-term-fu",
+      "source_id": "keynote522-5yr-nejm-2024",
+      "url": "https://doi.org/10.1056/NEJMoa2409932"
+    },
+    {
+      "cohort_id": "keynote522-tnbc-pembro-efs",
+      "doi": "10.1056/NEJMoa2409932",
+      "file_path": null,
+      "nct_id": "NCT03036488",
+      "signal_type": "sample_and_followup",
+      "snippet": "5-yr OS/EFS publication (Schmid et al., NEJM 2024, mFU 75.1mo). | None | n=784 | follow-up 75.1 months | 36.0 months 0.845 km_estimate 60.0 months 0.812 km_estimate",
+      "source_id": "keynote522-5yr-nejm-2024",
+      "url": "https://doi.org/10.1056/NEJMoa2409932"
+    },
+    {
+      "cohort_id": "keynote522-tnbc-pembro-efs",
+      "doi": "10.1056/NEJMoa2409932",
+      "file_path": null,
+      "nct_id": "NCT03036488",
+      "signal_type": "sample_and_followup",
+      "snippet": "EFS publication (Schmid et al., NEJM 2024, mFU 75.1mo). | None | n=784 | follow-up 75.1 months | 36.0 months 0.845 km_estimate 60.0 months 0.812 km_estimate",
+      "source_id": "keynote522-5yr-nejm-2024",
+      "url": "https://doi.org/10.1056/NEJMoa2409932"
+    },
+    {
+      "cohort_id": "satricel-ct041-st01-gastric-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04581473",
+      "signal_type": "sample_and_followup",
+      "snippet": "RCT in 3L+ G/GEJC: rapid late-line decay (mOS 7.92mo). | None | n=104 | follow-up 14.4 months | 7.92 months 0.5 km_median",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": "satricel-ct041-st01-gastric-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04581473",
+      "signal_type": "sample_and_followup",
+      "snippet": "cet 2025 RCT in 3L+ G/GEJC: rapid late-line decay (mOS 7.92mo). | None | n=104 | follow-up 14.4 months | 7.92 months 0.5 km_median",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "sample_and_followup",
+      "snippet": "R 0.73, CR 39.5% vs 26.7%, OS HR 0.96); CT.gov v2 ACTIVE_NOT_RECRUITING (n=440, hasResults=false). Peer-reviewed Blood/Lancet primary manuscript still ABSENT as of 2026-11-27. | DLBCL ADC press-neq-peer negative",
+      "source_id": "lotis5-ash2026-abstract920-scheduled-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": "lotis5-dlbcl-loncar-pfs",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "sample_and_followup",
+      "snippet": "(ASH 2026 #920 pending): rapid PFS decay (6.1mo) & OS HR 0.96. | None | n=440 | follow-up 24.0 months | 6.1 months 0.5 km_median",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": "lotis5-dlbcl-loncar-pfs",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "sample_and_followup",
+      "snippet": "26 #920 pending): rapid PFS decay (6.1mo) & OS HR 0.96. | None | n=440 | follow-up 24.0 months | 6.1 months 0.5 km_median",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT06208150",
+      "signal_type": "sample_and_followup",
+      "snippet": "J ASH 2026 schedule (Nov 2026) + CT.gov v2 (lastUpdatePosted 2026-11-03, n=838, ACTIVE_NOT_RECRUITING, hasResults=false): primary analysis scheduled for Oral Abstract #0426 (Dec 12, 2026; prior topline Tec-Tal PFS HR 0.1",
+      "source_id": "monumental6-ash2026-abstract0426-scheduled-wake29",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "ntigen vaccines prime long-lived CD8+ T cells in pancreatic cancer | Ph1 n=16 resected PDAC; immune responders RFS NR vs 13.4mo nonresponders at 3.2y; correlation not causation. | vaccine PDAC neoantigen near-curative",
+      "source_id": "nature-2025-pdac-mrna-vaccine",
+      "url": "https://www.nature.com/articles/s41586-024-08508-4"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "lized mRNA vaccines evoke durable T cell immunity in adjuvant TNBC | Ph1 n=14 early TNBC; durable T-cell responses; 11 relapse-free up to 6y; 3 recurred \u2014 not metastatic cure trial. | TNBC vaccine neoantigen",
+      "source_id": "nature-2025-tnbc-mrna-vaccine",
+      "url": "https://www.nature.com/articles/s41586-025-10004-2"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07066995",
+      "signal_type": "sample_and_followup",
+      "snippet": "(wake #28) | CT.gov v2 verified 2026-11-27 (lastUpdatePosted 2025-07-15, n=60, hasResults=false) + Oct 2026 review PMC13692927: BAH2573-102 remains RECRUITING; first-patient DLT and efficacy Results remain ABSENT. | PDAC",
+      "source_id": "nct07066995-pdac-dual-cart-dlt-absent-wake28",
+      "url": "https://clinicaltrials.gov/study/NCT07066995"
+    },
+    {
+      "cohort_id": "e1910-blina-all-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT02003222",
+      "signal_type": "sample_and_followup",
+      "snippet": "parametric pi unidentifiable. | <0.01% (1e-4) flow cytometry at entry | n=112 | follow-up 43.0 months | 36.0 months 0.85 km_estimate",
+      "source_id": "nejm-2023-blinatumomab-e1910",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2312948"
+    },
+    {
+      "cohort_id": "e1910-blina-all-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT02003222",
+      "signal_type": "sample_and_followup",
+      "snippet": "ric pi unidentifiable. | <0.01% (1e-4) flow cytometry at entry | n=112 | follow-up 43.0 months | 36.0 months 0.85 km_estimate",
+      "source_id": "nejm-2023-blinatumomab-e1910",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2312948"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "emcitabine in resected PDAC | Conroy et al. JAMA Oncol 2022 (mFU 69.7mo, N=493): mFOLFIRINOX vs gemcitabine mDFS 21.4 vs 12.8mo, 5y DFS 26.1% vs 19.0%; mOS 53.5 vs 35.5mo, 5y OS 43.2% vs 31.4%. | PDAC chemo adjuvant phas",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": "prodige24-pdac-gem-dfs",
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": "NCT01526135",
+      "signal_type": "sample_and_followup",
+      "snippet": "ine control arm (NEJM 2018 3-yr & JAMA Oncol 2022 5-yr update). | None | n=246 | follow-up 69.7 months | 12.8 months 0.5 km_median 36.0 months 0.214 km_estimate 60.0 months 0.19 km_estimate",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": "prodige24-pdac-gem-dfs",
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": "NCT01526135",
+      "signal_type": "sample_and_followup",
+      "snippet": "rol arm (NEJM 2018 3-yr & JAMA Oncol 2022 5-yr update). | None | n=246 | follow-up 69.7 months | 12.8 months 0.5 km_median 36.0 months 0.214 km_estimate 60.0 months 0.19 km_estimate",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": "prodige24-pdac-mffx-dfs",
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": "NCT01526135",
+      "signal_type": "sample_and_followup",
+      "snippet": "NOX arm (NEJM 2018 3-yr & JAMA Oncol 2022 5-yr update). | None | n=247 | follow-up 69.7 months | 21.4 months 0.5 km_median 36.0 months 0.397 km_estimate 60.0 months 0.261 km_estimate",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": "prodige24-pdac-mffx-dfs",
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": "NCT01526135",
+      "signal_type": "sample_and_followup",
+      "snippet": "mFOLFIRINOX arm (NEJM 2018 3-yr & JAMA Oncol 2022 5-yr update). | None | n=247 | follow-up 69.7 months | 21.4 months 0.5 km_median 36.0 months 0.397 km_estimate 60.0 months 0.261 km_estimate",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "irecTT-1 Ph2 talquetamab+teclistamab in true EMD myeloma | Peer NEJM Ph2 n=90 true EMD: ORR 79%; 12mo DOR among responders 64%; 12mo PFS 61%; 12mo OS 74%; mFU 12.6mo. Grade \u22653 AEs 76%; infection deaths noted. Hema progre",
+      "source_id": "redirectt1-nejm-2025-emd-ph2",
+      "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2514752"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2026.44.16_suppl.2557",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "ASCO 2026 \u2014 satri-cel sequential after 1L G/GEJ long-term FU (n=5) | Abstract 2557: n=5 satri-cel after 1L chemo; confirmatory ORR 100% among 4 with target lesions; mPFS/OS from 1L start 20.9/22.1mo; 2 alive at",
+      "source_id": "satri-cel-asco2026-1l-sequential-ltfu-n5",
+      "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.2557"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2026.44.16_suppl.2557",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "satri-cel sequential after 1L G/GEJ long-term FU (n=5) | Abstract 2557: n=5 satri-cel after 1L chemo; confirmatory ORR 100% among 4 with target lesions; mPFS/OS from 1L start 20.9/22.1mo; 2 alive at 58.1 and 51.1mo FU; m",
+      "source_id": "satri-cel-asco2026-1l-sequential-ltfu-n5",
+      "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.2557"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1016/j.annonc.2026.08.1241",
+      "file_path": null,
+      "nct_id": "NCT06857786",
+      "signal_type": "sample_and_followup",
+      "snippet": "ESMO 2026 1056P embargo lifted (Ann Oncol Nov 2026; cutoff 2026-09-14): n=10 post-D2 R0 (y)pT4aN+/T4bNany G/GEJC infused (90% diffuse, 70% signet-ring); 0/10 recurrences, 12mo DFS 100% (7>12mo, 5>18mo, 2>21mo; mDFS NR); ",
+      "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+      "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+    },
+    {
+      "cohort_id": "satricel-esmo2026-1056p-adjuvant-dfs",
+      "doi": "10.1016/j.annonc.2026.08.1241",
+      "file_path": null,
+      "nct_id": "NCT06857786",
+      "signal_type": "sample_and_followup",
+      "snippet": "2026): uncontrolled n=10 short-FU consolidation signal. | None | n=10 | follow-up 12.0 months | 12.0 months 1.0 raw_proportion",
+      "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+      "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+    },
+    {
+      "cohort_id": "satricel-esmo2026-1056p-adjuvant-dfs",
+      "doi": "10.1016/j.annonc.2026.08.1241",
+      "file_path": null,
+      "nct_id": "NCT06857786",
+      "signal_type": "sample_and_followup",
+      "snippet": "col Nov 2026): uncontrolled n=10 short-FU consolidation signal. | None | n=10 | follow-up 12.0 months | 12.0 months 1.0 raw_proportion",
+      "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+      "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+    },
+    {
+      "cohort_id": "satricel-esmo2026-1056p-adjuvant-dfs",
+      "doi": "10.1016/j.annonc.2026.08.1241",
+      "file_path": null,
+      "nct_id": "NCT06857786",
+      "signal_type": "sample_and_followup",
+      "snippet": "e_cart | DFS | ESMO 2026 Poster 1056P (Ann Oncol Nov 2026): uncontrolled n=10 short-FU consolidation signal. | None | n=10 | follow-up 12.0 months | 12.0 months 1.0 raw_proportion",
+      "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+      "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07179484",
+      "signal_type": "sample_and_followup",
+      "snippet": "T05911217 remain recruiting/not-yet; no new peer Results since ASCO 2557 n=5 LTFU. | CLDN18.2 CAR-T gastric recruiting",
+      "source_id": "satri-earlier-line-no-new-results-wake16",
+      "url": "https://clinicaltrials.gov/study/NCT07179484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07179484",
+      "signal_type": "sample_and_followup",
+      "snippet": "CT06857786 ESMO abstract not yet public; no new peer KM beyond ASCO 2557 n=5 LTFU. | CLDN18.2 CAR-T gastric negative",
+      "source_id": "satri-earlier-line-peer-results-still-absent-wake23",
+      "url": "https://clinicaltrials.gov/study/NCT07179484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07179484",
+      "signal_type": "sample_and_followup",
+      "snippet": "Satri earlier-line IIT peer Results still ABSENT beyond ASCO n=5 (wake | NCT07179484 / NCT05911217 recruiting pipeline; NCT06857786 ESMO abstract not yet public; no new peer KM beyond ASCO 2557 n=5 LTFU. | CLDN",
+      "source_id": "satri-earlier-line-peer-results-still-absent-wake23",
+      "url": "https://clinicaltrials.gov/study/NCT07179484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07179484",
+      "signal_type": "sample_and_followup",
+      "snippet": "T06857786 still NOT_YET_RECRUITING; no new peer Results beyond ASCO 2557 n=5. | CLDN18.2 CAR-T gastric negative",
+      "source_id": "satri-iit-results-still-absent-wake20",
+      "url": "https://clinicaltrials.gov/study/NCT07179484"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1016/S1470-2045(09)70025-7",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "f EORTC-NCIC RT+TMZ vs RT alone in GBM | Stupp et al. Lancet Oncol 2009 (N=573): RT+TMZ vs RT alone 2y OS 27.2% vs 10.9%, 3y OS 16.0% vs 4.4%, 4y OS 12.1% vs 3.0%, 5y OS 9.8% vs 1.9%. | GBM chemoradiation phase3 long-ter",
+      "source_id": "stupp-5yr-lancetoncol-2009",
+      "url": "https://doi.org/10.1016/S1470-2045(09)70025-7"
+    },
+    {
+      "cohort_id": "stupp-gbm-rt-alone-os",
+      "doi": "10.1016/S1470-2045(09)70025-7",
+      "file_path": null,
+      "nct_id": "NCT00006353",
+      "signal_type": "sample_and_followup",
+      "snippet": "analysis (Lancet Oncology 2009), RT-alone control arm. | None | n=286 | follow-up 60.0 months | 12.1 months 0.5 km_median 24.0 months 0.109 km_estimate 36.0 months 0.044 km_estimate 48.0 months 0.03 km_estimate 60.0 mont",
+      "source_id": "stupp-5yr-lancetoncol-2009",
+      "url": "https://doi.org/10.1016/S1470-2045(09)70025-7"
+    },
+    {
+      "cohort_id": "stupp-gbm-rt-alone-os",
+      "doi": "10.1016/S1470-2045(09)70025-7",
+      "file_path": null,
+      "nct_id": "NCT00006353",
+      "signal_type": "sample_and_followup",
+      "snippet": "upp 5-yr analysis (Lancet Oncology 2009), RT-alone control arm. | None | n=286 | follow-up 60.0 months | 12.1 months 0.5 km_median 24.0 months 0.109 km_estimate 36.0 months 0.044 km_estimate 48.0 months 0.03 km_estimate ",
+      "source_id": "stupp-5yr-lancetoncol-2009",
+      "url": "https://doi.org/10.1016/S1470-2045(09)70025-7"
+    },
+    {
+      "cohort_id": "stupp-gbm-rt-tmz-os",
+      "doi": "10.1016/S1470-2045(09)70025-7",
+      "file_path": null,
+      "nct_id": "NCT00006353",
+      "signal_type": "sample_and_followup",
+      "snippet": "Stupp 5-yr analysis (Lancet Oncology 2009), RT+TMZ arm. | None | n=287 | follow-up 60.0 months | 14.6 months 0.5 km_median 24.0 months 0.272 km_estimate 36.0 months 0.16 km_estimate 48.0 months 0.121 km_estimate 60.0 mon",
+      "source_id": "stupp-5yr-lancetoncol-2009",
+      "url": "https://doi.org/10.1016/S1470-2045(09)70025-7"
+    },
+    {
+      "cohort_id": "stupp-gbm-rt-tmz-os",
+      "doi": "10.1016/S1470-2045(09)70025-7",
+      "file_path": null,
+      "nct_id": "NCT00006353",
+      "signal_type": "sample_and_followup",
+      "snippet": "TC-NCIC Stupp 5-yr analysis (Lancet Oncology 2009), RT+TMZ arm. | None | n=287 | follow-up 60.0 months | 14.6 months 0.5 km_median 24.0 months 0.272 km_estimate 36.0 months 0.16 km_estimate 48.0 months 0.121 km_estimate ",
+      "source_id": "stupp-5yr-lancetoncol-2009",
+      "url": "https://doi.org/10.1016/S1470-2045(09)70025-7"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1038/s41467-026-76667-1",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "sample_and_followup",
+      "snippet": "at >3yr (41mo mFU) vs 3/16 observation; Phase 2 randomization complete (n=38, 2yr DFS primary expected Q1 2028). Small-n Ph1 != confirmatory cure. | vaccine neoantigen HNSCC adjuvant solid",
+      "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+      "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+      "cohort_id": "tg4050-hnscc-ph1-dfs",
+      "doi": "10.1038/s41467-026-76667-1",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "sample_and_followup",
+      "snippet": "_neoantigen_vaccine | DFS | TG4050 Ph1 adjuvant HNSCC (Nat Commun 2026): n=16 Phase 1 exploratory cohort underpowered for confirmatory plateau. | None | n=16 | follow-up 41.0 months | 24.0 months 1.0 raw_proportion 36.0 ",
+      "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+      "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+      "cohort_id": "tg4050-hnscc-ph1-dfs",
+      "doi": "10.1038/s41467-026-76667-1",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "sample_and_followup",
+      "snippet": "ase 1 exploratory cohort underpowered for confirmatory plateau. | None | n=16 | follow-up 41.0 months | 24.0 months 1.0 raw_proportion 36.0 months 1.0 raw_proportion",
+      "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+      "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+      "cohort_id": "tg4050-hnscc-ph1-dfs",
+      "doi": "10.1038/s41467-026-76667-1",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "sample_and_followup",
+      "snippet": "xploratory cohort underpowered for confirmatory plateau. | None | n=16 | follow-up 41.0 months | 24.0 months 1.0 raw_proportion 36.0 months 1.0 raw_proportion",
+      "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+      "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07652242",
+      "signal_type": "sample_and_followup",
+      "snippet": "osted for personalized neoantigen vaccines in TNBC; Nature Ph1 adjuvant (n=14) and VITAL-TNBC NCT07652242 remain early-phase/recruiting. | TNBC vaccine neoantigen negative",
+      "source_id": "tnbc-neoantigen-randomized-os-absent-wake30",
+      "url": "https://acir.org/weekly-digests/2026/march/neoantigen-vaccination-boosts-long-lasting-t-cell-responses-in-tnbc"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2026.44.16_suppl.2557",
+      "file_path": null,
+      "nct_id": "NCT06857786",
+      "signal_type": "sample_and_followup",
+      "snippet": "Ralph wake | Wake #9: satri 1L-sequential LTFU n=5 banked (medium); adjuvant NCT06857786 / GIANT go-no-go / dual PDAC CAR DLT still ABSENT. | meta ralph",
+      "source_id": "wake9-bank",
+      "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.2557"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1182/blood.2022018893",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "sample_and_followup",
+      "snippet": "e ciloleucel in refractory LBCL | Neelapu et al. Blood 2023 (mFU 63.1mo, N=101): mOS 25.8mo, 5y OS 42.6% (95% CI 32.8-51.9%), 5y DSS 51.0%, 31% ongoing responses. | LBCL CAR-T CD19 cure-plateau long-term-fu",
+      "source_id": "zuma1-5yr-blood-2023",
+      "url": "https://doi.org/10.1182/blood.2022018893"
+    },
+    {
+      "cohort_id": "zuma1-axicel-lbcl-os",
+      "doi": "10.1182/blood.2022018893",
+      "file_path": null,
+      "nct_id": "NCT02348216",
+      "signal_type": "sample_and_followup",
+      "snippet": "follow-up (Neelapu et al., Blood 2023; mFU 63.1mo, mOS 25.8mo). | None | n=101 | follow-up 63.1 months | 24.0 months 0.505 km_estimate 48.0 months 0.44 km_estimate 60.0 months 0.426 km_estimate",
+      "source_id": "zuma1-5yr-blood-2023",
+      "url": "https://doi.org/10.1182/blood.2022018893"
+    },
+    {
+      "cohort_id": "zuma1-axicel-lbcl-os",
+      "doi": "10.1182/blood.2022018893",
+      "file_path": null,
+      "nct_id": "NCT02348216",
+      "signal_type": "sample_and_followup",
+      "snippet": "p (Neelapu et al., Blood 2023; mFU 63.1mo, mOS 25.8mo). | None | n=101 | follow-up 63.1 months | 24.0 months 0.505 km_estimate 48.0 months 0.44 km_estimate 60.0 months 0.426 km_estimate",
+      "source_id": "zuma1-5yr-blood-2023",
+      "url": "https://doi.org/10.1182/blood.2022018893"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1158/1538-7445.am2026-ct103",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "CT103 \u2014 CAR-PRISM cilta-cel in HR-SMM complete cohort | Abstract CT103 \u2014 20/20 MRD-neg 10^-6 by mo2; 6 pts >18mo still MRD-neg; dose cut to 0.3e6 for NINTs; longer FU still required for cure claim. | CAR-T myeloma MRD cu",
+      "source_id": "aacr-2026-car-prism-ct103",
+      "url": "https://doi.org/10.1158/1538-7445.am2026-ct103"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1158/1538-7445.am2026-ct103",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "AACR CT103 \u2014 six CAR-PRISM patients >18mo still MRD-neg | Abstract: 6/6 with >18mo FU remain MRD-neg; supports durability hypothesis but n small \u2014 not a 24mo full-cohort Results paper. | CAR-T myeloma MRD CAR-PRISM",
+      "source_id": "car-prism-aacr-ct103-18mo-subset",
+      "url": "https://doi.org/10.1158/1538-7445.am2026-ct103"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT05767359",
+      "signal_type": "survival_statistic",
+      "snippet": "s=false): no mature >=24mo full-cohort update beyond Nat Med 15.3mo mFU (20/20 MRD-neg 10^-6 at mo2). MRD!=cured; hema!=solid. | myeloma CAR-T MRD negative",
+      "source_id": "car-prism-mature-24mo-still-absent-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT05767359"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "-cel in CARTITUDE-1 RRMM | Jagannath et al. JCO 2025 (mFU 61.3mo, N=97): mOS 60.7mo; raw subset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg. | myeloma CAR-T BCMA ",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "M | Jagannath et al. JCO 2025 (mFU 61.3mo, N=97): mOS 60.7mo; raw subset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg. | myeloma CAR-T BCMA long-term-fu",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "ubset 32/97 (33.0%) alive and progression-free >=5y without maintenance; 12/12 tested single-center MRD-neg. | myeloma CAR-T BCMA long-term-fu",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": "cartitude1-ciltacel-rrmm-pfs",
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": "NCT03548207",
+      "signal_type": "survival_statistic",
+      "snippet": "CARTITUDE-1 5-yr update (Jagannath et al., JCO 2025): 60mo value is raw 32/97 subset proportion, excluded from KM curve fitting. | 1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset | n=97 | follow-up 61.3 months",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": "cartitude1-ciltacel-rrmm-pfs",
+      "doi": "10.1200/JCO-25-00760",
+      "file_path": null,
+      "nct_id": "NCT03548207",
+      "signal_type": "survival_statistic",
+      "snippet": "subset proportion, excluded from KM curve fitting. | 1e-5 to 1e-6 NGS in 12/12 tested >=5y single-center subset | n=97 | follow-up 61.3 months | 12.0 months 0.77 km_estimate 27.0 months 0.55 km_estimate 36.0 months 0.475",
+      "source_id": "cartitude1-5yr-jco-2025",
+      "url": "https://doi.org/10.1200/JCO-25-00760"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01844505",
+      "signal_type": "survival_statistic",
+      "snippet": "067 (NCT01844505, N=945): 10-yr OS 43% Nivo+Ipi (mOS 71.9mo), 37% Nivo (mOS 36.9mo), 19% Ipi (mOS 19.9mo); landmark Nivo+Ipi OS 73% (1y), 58% (3y), 52% (5y), 49% (6.5y), 43% (10y); 96% 10-yr MSS if PF at 3y. | melanoma C",
+      "source_id": "checkmate067-10yr-nejm-2024",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01844505",
+      "signal_type": "survival_statistic",
+      "snippet": "45): 10-yr OS 43% Nivo+Ipi (mOS 71.9mo), 37% Nivo (mOS 36.9mo), 19% Ipi (mOS 19.9mo); landmark Nivo+Ipi OS 73% (1y), 58% (3y), 52% (5y), 49% (6.5y), 43% (10y); 96% 10-yr MSS if PF at 3y. | melanoma CPI dual-target cure-p",
+      "source_id": "checkmate067-10yr-nejm-2024",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT01844505",
+      "signal_type": "survival_statistic",
+      "snippet": "| Final 10-yr CheckMate 067 (NCT01844505, N=945): 10-yr OS 43% Nivo+Ipi (mOS 71.9mo), 37% Nivo (mOS 36.9mo), 19% Ipi (mOS 19.9mo); landmark Nivo+Ipi OS 73% (1y), 58% (3y), 52% (5y), 49% (6.5y), 43% (10y); 96% 10-yr MSS i",
+      "source_id": "checkmate067-10yr-nejm-2024",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407417"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "survival_statistic",
+      "snippet": "3 Active not recruiting n=440; primary completion ~Mar 2026; topline PFS HR 0.73 \u2014 full manuscript/KM still absent as of wake. | ADC DLBCL Ph3 NCT",
+      "source_id": "ctgov-nct04384484-lotis5",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT06208150",
+      "signal_type": "survival_statistic",
+      "snippet": "c vs Tal-P vs EPd/PVd | Ph3 RECRUITING n~795; primary PFS; press topline HR 0.11 Tec-Tal \u2014 Results tables NOT posted (press\u2260peer review). | myeloma bispecific dual-antigen Ph3 NCT",
+      "source_id": "ctgov-nct06208150-monumental6",
+      "url": "https://clinicaltrials.gov/study/NCT06208150"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO.22.00642",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "23 (mFU 38.8mo, N=79): mEFS 24mo, 3y EFS 44% (95% CI 31-57%), 3y OS 63% (95% CI 51-73%), 3y RFS 52% censored. | ALL CAR-T CD19 long-term-fu",
+      "source_id": "eliana-3yr-jco-2023",
+      "url": "https://doi.org/10.1200/JCO.22.00642"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/JCO.22.00642",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "ALL | Laetsch et al. JCO 2023 (mFU 38.8mo, N=79): mEFS 24mo, 3y EFS 44% (95% CI 31-57%), 3y OS 63% (95% CI 51-73%), 3y RFS 52% censored. | ALL CAR-T CD19 long-term-fu",
+      "source_id": "eliana-3yr-jco-2023",
+      "url": "https://doi.org/10.1200/JCO.22.00642"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "l analysis (N=728): molecular recurrence-free survival (MMR) 61% at 6mo (434/728) and 46% at 36mo (309/678), showing sharp early relapse then durable functional-cure plateau. | CML TKI TFR cure-plateau functional-cure",
+      "source_id": "euroski-final-jco-2024",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01647"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "lar recurrence-free survival (MMR) 61% at 6mo (434/728) and 46% at 36mo (309/678), showing sharp early relapse then durable functional-cure plateau. | CML TKI TFR cure-plateau functional-cure",
+      "source_id": "euroski-final-jco-2024",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.23.01647"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2025.43.16_suppl.4003",
+      "file_path": null,
+      "nct_id": "NCT04581473",
+      "signal_type": "survival_statistic",
+      "snippet": "-T in solid tumors (NCT04581473); mPFS 3.25 vs 1.77mo HR 0.366; OS trend HR 0.693 \u2014 not a cure plateau yet. | CAR-T solid-tumor CLDN18.2 randomized gastric",
+      "source_id": "jco-2025-satri-cel-ct041",
+      "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.4003"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2025.43.16_suppl.4003",
+      "file_path": null,
+      "nct_id": "NCT04581473",
+      "signal_type": "survival_statistic",
+      "snippet": "irmatory RCT of CAR-T in solid tumors (NCT04581473); mPFS 3.25 vs 1.77mo HR 0.366; OS trend HR 0.693 \u2014 not a cure plateau yet. | CAR-T solid-tumor CLDN18.2 randomized gastric",
+      "source_id": "jco-2025-satri-cel-ct041",
+      "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.4003"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2025.43.16_suppl.4003",
+      "file_path": null,
+      "nct_id": "NCT04581473",
+      "signal_type": "survival_statistic",
+      "snippet": "results | First confirmatory RCT of CAR-T in solid tumors (NCT04581473); mPFS 3.25 vs 1.77mo HR 0.366; OS trend HR 0.693 \u2014 not a cure plateau yet. | CAR-T solid-tumor CLDN18.2 randomized gastric",
+      "source_id": "jco-2025-satri-cel-ct041",
+      "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.4003"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1056/NEJMoa2409932",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "N=1174): 5y OS 86.6% vs 81.7% (HR 0.66, P=0.002); 5y EFS 81.2% vs 72.2% (HR 0.65). | TNBC CPI neoadjuvant phase3 long-term-fu",
+      "source_id": "keynote522-5yr-nejm-2024",
+      "url": "https://doi.org/10.1056/NEJMoa2409932"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1056/NEJMoa2409932",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "id et al. NEJM 2024 (mFU 75.1mo, N=1174): 5y OS 86.6% vs 81.7% (HR 0.66, P=0.002); 5y EFS 81.2% vs 72.2% (HR 0.65). | TNBC CPI neoadjuvant phase3 long-term-fu",
+      "source_id": "keynote522-5yr-nejm-2024",
+      "url": "https://doi.org/10.1056/NEJMoa2409932"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1056/NEJMoa2409932",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "r) | Schmid et al. NEJM 2024 (mFU 75.1mo, N=1174): 5y OS 86.6% vs 81.7% (HR 0.66, P=0.002); 5y EFS 81.2% vs 72.2% (HR 0.65). | TNBC CPI neoadjuvant phase3 long-term-fu",
+      "source_id": "keynote522-5yr-nejm-2024",
+      "url": "https://doi.org/10.1056/NEJMoa2409932"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "peer-reviewed first solid-tumor CAR-T RCT; mPFS 3.25 vs 1.77mo HR 0.37; mOS 7.92 vs 5.49 HR 0.69 (not statistically conclusive for cure); CRS 95%. | CAR-T solid-tumor CLDN18.2 randomized peer-reviewed gastric",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "rst solid-tumor CAR-T RCT; mPFS 3.25 vs 1.77mo HR 0.37; mOS 7.92 vs 5.49 HR 0.69 (not statistically conclusive for cure); CRS 95%. | CAR-T solid-tumor CLDN18.2 randomized peer-reviewed gastric",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "| Lancet peer-reviewed first solid-tumor CAR-T RCT; mPFS 3.25 vs 1.77mo HR 0.37; mOS 7.92 vs 5.49 HR 0.69 (not statistically conclusive for cure); CRS 95%. | CAR-T solid-tumor CLDN18.2 randomized peer-reviewed gastric",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "\u2014 Lancet phase 2 RCT | Lancet peer-reviewed first solid-tumor CAR-T RCT; mPFS 3.25 vs 1.77mo HR 0.37; mOS 7.92 vs 5.49 HR 0.69 (not statistically conclusive for cure); CRS 95%. | CAR-T solid-tumor CLDN18.2 randomized pee",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": "satricel-ct041-st01-gastric-os",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04581473",
+      "signal_type": "survival_statistic",
+      "snippet": "| OS | CT041-ST-01 Lancet 2025 RCT in 3L+ G/GEJC: rapid late-line decay (mOS 7.92mo). | None | n=104 | follow-up 14.4 months | 7.92 months 0.5 km_median",
+      "source_id": "lancet-2025-satri-cel-ct041",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00860-8/abstract"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "survival_statistic",
+      "snippet": "2026 Oral #920 scheduled Dec 14, 2026 (prior topline Lonca-R vs R-GemOx mPFS 6.1 vs 4.7mo HR 0.73, CR 39.5% vs 26.7%, OS HR 0.96); CT.gov v2 ACTIVE_NOT_RECRUITING (n=440, hasResults=false). Peer-reviewed Blood/Lancet pri",
+      "source_id": "lotis5-ash2026-abstract920-scheduled-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "survival_statistic",
+      "snippet": "heduled Dec 14, 2026 (prior topline Lonca-R vs R-GemOx mPFS 6.1 vs 4.7mo HR 0.73, CR 39.5% vs 26.7%, OS HR 0.96); CT.gov v2 ACTIVE_NOT_RECRUITING (n=440, hasResults=false). Peer-reviewed Blood/Lancet primary manuscript s",
+      "source_id": "lotis5-ash2026-abstract920-scheduled-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "survival_statistic",
+      "snippet": "line Lonca-R vs R-GemOx mPFS 6.1 vs 4.7mo HR 0.73, CR 39.5% vs 26.7%, OS HR 0.96); CT.gov v2 ACTIVE_NOT_RECRUITING (n=440, hasResults=false). Peer-reviewed Blood/Lancet primary manuscript still ABSENT as of 2026-11-27. |",
+      "source_id": "lotis5-ash2026-abstract920-scheduled-wake29",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "till absent (wake | Active not recruiting; June 2026 company topline PFS HR 0.73; no Blood/Lancet/Haematologica primary manuscript in searched sources as of 2026-09-05. | ADC DLBCL negative press-neq-peer",
+      "source_id": "lotis5-peer-reviewed-manuscript-still-absent-wake4",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "39.5% vs 26.7%; among CR, 48.5% vs 16.7% remain in remission at 24mo; OS HR 0.96 (switching confounder claimed). Peer manuscript ABSENT; hema\u2260solid cure. | DLBCL ADC Ph3 press-neq-peer hema",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "LOTIS-5 Lonca-R vs R-GemOx press topline PFS HR 0.73 (Jun 2026) | Press: Lonca-R mPFS 6.1 vs 4.7mo (HR 0.73, P=.008); ORR 58.1% vs 45.2%; CR 39.5% vs 26.7%; among CR, 48.5% vs 16.7% remain in remiss",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "Lonca-R vs R-GemOx press topline PFS HR 0.73 (Jun 2026) | Press: Lonca-R mPFS 6.1 vs 4.7mo (HR 0.73, P=.008); ORR 58.1% vs 45.2%; CR 39.5% vs 26.7%; among CR, 48.5% vs 16.7% remain in remission at 24mo; OS HR 0.96 (switc",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "line PFS HR 0.73 (Jun 2026) | Press: Lonca-R mPFS 6.1 vs 4.7mo (HR 0.73, P=.008); ORR 58.1% vs 45.2%; CR 39.5% vs 26.7%; among CR, 48.5% vs 16.7% remain in remission at 24mo; OS HR 0.96 (switching confounder claimed). Pe",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "press topline PFS HR 0.73 (Jun 2026) | Press: Lonca-R mPFS 6.1 vs 4.7mo (HR 0.73, P=.008); ORR 58.1% vs 45.2%; CR 39.5% vs 26.7%; among CR, 48.5% vs 16.7% remain in remission at 24mo; OS HR 0.96 (switching confounder cla",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": "lotis5-dlbcl-loncar-pfs",
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT04384484",
+      "signal_type": "survival_statistic",
+      "snippet": "IS-5 press topline (ASH 2026 #920 pending): rapid PFS decay (6.1mo) & OS HR 0.96. | None | n=440 | follow-up 24.0 months | 6.1 months 0.5 km_median",
+      "source_id": "lotis5-press-topline-jun2026",
+      "url": "https://www.targetedonc.com/view/loncastuximab-tesirine-plus-rituximab-meets-pfs-end-point-in-r-r-dlbcl"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "LOTIS-5 Ph3 ZYNLONTA + rituximab in r/r DLBCL topline | Ph3 PFS win HR 0.73; higher CR/DoCR vs R-GemOx; confirmatory for accelerated ADC \u2014 not a cure claim. | ADC DLBCL Ph3",
+      "source_id": "lotis5-zynlonta-2026",
+      "url": "https://ir.adctherapeutics.com/2026-06-03-ADC-Therapeutics-Announces-Results-From-LOTIS-5-Phase-3-Confirmatory-Clinical-Trial-of-ZYNLONTA-R-in-Combination-with-Rituximab-in-Relapsed-or-Refractory-Diffuse-Large-B-Cell-Lymphoma"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT06208150",
+      "signal_type": "survival_statistic",
+      "snippet": "Oral Abstract #0426 (Dec 12, 2026; prior topline Tec-Tal PFS HR 0.11, OS HR 0.38). Full KM medians/safety tables & peer manuscript still ABSENT as of 2026-11-27. | myeloma bispecific dual-target press-neq-peer negative",
+      "source_id": "monumental6-ash2026-abstract0426-scheduled-wake29",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT06208150",
+      "signal_type": "survival_statistic",
+      "snippet": "heduled for Oral Abstract #0426 (Dec 12, 2026; prior topline Tec-Tal PFS HR 0.11, OS HR 0.38). Full KM medians/safety tables & peer manuscript still ABSENT as of 2026-11-27. | myeloma bispecific dual-target press-neq-pee",
+      "source_id": "monumental6-ash2026-abstract0426-scheduled-wake29",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "-05 searched sources: ASH 2024 = trial-in-progress only; July 2026 press HR 0.11; no congress KM/medians/safety tables posted. | myeloma bispecific negative press-neq-peer",
+      "source_id": "monumental6-congress-km-still-absent-wake4",
+      "url": "https://clinicaltrials.gov/study/NCT06208150"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "-6 congress KM still absent (wake | Recheck 2026-09-06: still press-only HR 0.11; no congress KM/medians/safety deck in searched sources. | myeloma bispecific negative press-neq-peer",
+      "source_id": "monumental6-km-still-absent-wake7",
+      "url": "https://clinicaltrials.gov/study/NCT06208150"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "TECVAYLI + TALVEY MonumenTAL-6 Ph3 dual BCMA/GPRC5D | Press topline HR 0.11 PFS / 0.38 OS vs SOC; dual-antigen off-the-shelf \u2014 bank when peer-reviewed tables land. | bispecific myeloma dual-antigen",
+      "source_id": "monumental6-tec-tal-2026",
+      "url": "https://www.prnewswire.com/news-releases/tecvayli--talvey-reduced-the-risk-of-disease-progression-or-death-by-89-and-the-risk-of-death-by-62-in-earlier-line-relapsedrefractory-multiple-myeloma-302833309.html"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": ": mFOLFIRINOX vs gemcitabine mDFS 21.4 vs 12.8mo, 5y DFS 26.1% vs 19.0%; mOS 53.5 vs 35.5mo, 5y OS 43.2% vs 31.4%. | PDAC chemo adjuvant phase3 long-term-fu",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1001/jamaoncol.2022.3829",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "y et al. JAMA Oncol 2022 (mFU 69.7mo, N=493): mFOLFIRINOX vs gemcitabine mDFS 21.4 vs 12.8mo, 5y DFS 26.1% vs 19.0%; mOS 53.5 vs 35.5mo, 5y OS 43.2% vs 31.4%. | PDAC chemo adjuvant phase3 long-term-fu",
+      "source_id": "prodige24-5yr-jamaoncol-2022",
+      "url": "https://doi.org/10.1001/jamaoncol.2022.3829"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1200/jco.2026.44.16_suppl.2557",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "firmatory ORR 100% among 4 with target lesions; mPFS/OS from 1L start 20.9/22.1mo; 2 alive at 58.1 and 51.1mo FU; manageable CRS. Small n \u2014 not randomized cure fraction; invent \u2260 invent doses. | CLDN18.2 CAR-T gastric ea",
+      "source_id": "satri-cel-asco2026-1l-sequential-ltfu-n5",
+      "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.2557"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1016/j.annonc.2026.08.1241",
+      "file_path": null,
+      "nct_id": "NCT06857786",
+      "signal_type": "survival_statistic",
+      "snippet": "t-D2 R0 (y)pT4aN+/T4bNany G/GEJC infused (90% diffuse, 70% signet-ring); 0/10 recurrences, 12mo DFS 100% (7>12mo, 5>18mo, 2>21mo; mDFS NR); Gr1-2 CRS 80%, 0% ICANS. Uncontrolled small-n short-FU signal -- NOT a cure plat",
+      "source_id": "satri-cel-esmo2026-1056p-adjuvant-annonc",
+      "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.64898/2026.01.06.25342687",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "survival_statistic",
+      "snippet": "ndomized Ph1 NCT04183166: immediate TG4050 0/16 relapses at mFU ~30mo vs 3/16 delayed-observation arm. Small-n Ph1 signal \u2014 NOT a confirmatory cure plateau. | neoantigen vaccine HNSCC adjuvant solid",
+      "source_id": "tg4050-hnsc-randomized-ph1-adjuvant-2026",
+      "url": "https://doi.org/10.64898/2026.01.06.25342687"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.64898/2026.01.06.25342687",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "survival_statistic",
+      "snippet": "omized Ph1 adjuvant HNSCC | Randomized Ph1 NCT04183166: immediate TG4050 0/16 relapses at mFU ~30mo vs 3/16 delayed-observation arm. Small-n Ph1 signal \u2014 NOT a confirmatory cure plateau. | neoantigen vaccine HNSCC adjuva",
+      "source_id": "tg4050-hnsc-randomized-ph1-adjuvant-2026",
+      "url": "https://doi.org/10.64898/2026.01.06.25342687"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1038/s41467-026-76667-1",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "survival_statistic",
+      "snippet": "FU (NEC/Transgene Sep 2026): Ph1 adjuvant HPV-neg HNSCC immediate TG4050 0/16 relapses at >3yr (41mo mFU) vs 3/16 observation; Phase 2 randomization complete (n=38, 2yr DFS primary expected Q1 2028). Small-n Ph1 != confi",
+      "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+      "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1038/s41467-026-76667-1",
+      "file_path": null,
+      "nct_id": "NCT04183166",
+      "signal_type": "survival_statistic",
+      "snippet": "uvant HPV-neg HNSCC immediate TG4050 0/16 relapses at >3yr (41mo mFU) vs 3/16 observation; Phase 2 randomization complete (n=38, 2yr DFS primary expected Q1 2028). Small-n Ph1 != confirmatory cure. | vaccine neoantigen H",
+      "source_id": "tg4050-natcomm-2026-adjuvant-hnscc",
+      "url": "https://doi.org/10.1038/s41467-026-76667-1"
+    },
+    {
+      "cohort_id": null,
+      "doi": null,
+      "file_path": null,
+      "nct_id": "NCT07652242",
+      "signal_type": "survival_statistic",
+      "snippet": "esults still ABSENT (wake #30) | Recheck 2026-11-27: no randomized Phase 2/3 OS Results posted for personalized neoantigen vaccines in TNBC; Nature Ph1 adjuvant (n=14) and VITAL-TNBC NCT07652242 remain early-phase/recrui",
+      "source_id": "tnbc-neoantigen-randomized-os-absent-wake30",
+      "url": "https://acir.org/weekly-digests/2026/march/neoantigen-vaccination-boosts-long-lasting-t-cell-responses-in-tnbc"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1016/j.annonc.2026.08.1241",
+      "file_path": null,
+      "nct_id": "NCT07066995",
+      "signal_type": "survival_statistic",
+      "snippet": "-ESMO 2026 catch-up) | Wake #28 (2026-11-27): Satri-cel ESMO 2026 1056P (0/10 relapse, 12mo DFS 100%, small-n), TG4050 Nat Commun 2026 + Ph2 randomized, and IMCODE003 ACTIVE_NOT_RECRUITING flip banked; IMCODE DFS / NCT07",
+      "source_id": "wake28-bank",
+      "url": "https://doi.org/10.1016/j.annonc.2026.08.1241"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1182/blood.2022018893",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "Neelapu et al. Blood 2023 (mFU 63.1mo, N=101): mOS 25.8mo, 5y OS 42.6% (95% CI 32.8-51.9%), 5y DSS 51.0%, 31% ongoing responses. | LBCL CAR-T CD19 cure-plateau long-term-fu",
+      "source_id": "zuma1-5yr-blood-2023",
+      "url": "https://doi.org/10.1182/blood.2022018893"
+    },
+    {
+      "cohort_id": null,
+      "doi": "10.1182/blood.2022018893",
+      "file_path": null,
+      "nct_id": null,
+      "signal_type": "survival_statistic",
+      "snippet": "ucel in refractory LBCL | Neelapu et al. Blood 2023 (mFU 63.1mo, N=101): mOS 25.8mo, 5y OS 42.6% (95% CI 32.8-51.9%), 5y DSS 51.0%, 31% ongoing responses. | LBCL CAR-T CD19 cure-plateau long-term-fu",
+      "source_id": "zuma1-5yr-blood-2023",
+      "url": "https://doi.org/10.1182/blood.2022018893"
+    },
+    {
+      "cohort_id": "zuma1-axicel-lbcl-os",
+      "doi": "10.1182/blood.2022018893",
+      "file_path": null,
+      "nct_id": "NCT02348216",
+      "signal_type": "survival_statistic",
+      "snippet": "rt | OS | ZUMA-1 5-yr follow-up (Neelapu et al., Blood 2023; mFU 63.1mo, mOS 25.8mo). | None | n=101 | follow-up 63.1 months | 24.0 months 0.505 km_estimate 48.0 months 0.44 km_estimate 60.0 months 0.426 km_estimate",
+      "source_id": "zuma1-5yr-blood-2023",
+      "url": "https://doi.org/10.1182/blood.2022018893"
+    }
+  ],
+  "status": "HUMAN_REVIEW_WAIT"
+}

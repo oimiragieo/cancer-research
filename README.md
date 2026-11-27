@@ -32,6 +32,9 @@ flowchart LR
 | **Descriptive Curve-Fit & Maturity** | `algorithms/cure_fraction.py` | Penalized-BIC Boag/Weibull descriptive curve fit requiring `>= 4` independent KM landmarks (`>= 24 mo` span, `>= 36 mo` FU, `n >= 30`), returning `null` on underdetermined/surrogate/raw-proportion cohorts |
 | **Heuristic Escape-Axis Coverage** | `algorithms/oncology_escape_graph.py` | 8-axis oncology escape bottleneck-penalized heuristic coverage scorer grounded in corpus provenance IDs |
 | **Local Cryptographic Audit Chain** | `algorithms/verified_loop.py` + `scripts/run_verified_loop.py` | Committed 8-file `results/trusted_manifest.json`, replay-verified staged publishing with rollback, deterministic hash-chained `results/discovery_ledger.jsonl` + chained `terminal_summary` receipt (zero timing fields), `< 1e-12` replay + full canonical schedule/param/verdict/auto-stop re-derivation |
+| **Paper Math Miner** | `algorithms/paper_math_miner.py` + `scripts/mine_paper_math.py` | Deterministic corpus/cohort or local-paper signal extraction and ranked, provenance-bound `MATHEMATICAL_HYPOTHESIS_ONLY` problem cards |
+| **Alternative-Lens Paper RSI** | `algorithms/paper_rsi_synthesizer.py` + `scripts/run_paper_rsi.py` | Four-round draft/referee/revision ratchet with claim-ledger bijection, citation and LaTeX/BibTeX gates, deterministic chained replay, and `HUMAN_REVIEW_WAIT` |
+| **Curated Local Skills** | `.agents/skills/README.md` | 12 vendored scientific skills plus the local `cancer-math-paper-rsi` workflow, with upstream license attribution |
 | **Published Research Report** | `docs/research/mathematical_insights_report.md` | Full reproducible mathematical & sentinel synthesis report |
 
 > *Legacy note:* Five inherited geroscience/longevity prototype modules from the original `live-forever` fork (`damage_control.py`, `saturating_removal.py`, `hallmarks_graph.py`, `portfolio_optimizer.py`, `trial_transparency.py`) remain intact for backward compatibility with existing tests; new oncology work uses the modules above.
@@ -80,7 +83,11 @@ python -m algorithms.oncology_escape_graph
 # 4. Verify committed trusted manifest, hash chain, < 1e-12 replay & re-derived verdicts
 python scripts/run_verified_loop.py --verify-replay --json
 
-# 5. Run linter & full unit test suite
+# 5. Verify the paper math queue and alternative-lens RSI manuscript
+python scripts/mine_paper_math.py --verify --json
+python scripts/run_paper_rsi.py --verify --json
+
+# 6. Run linter & full unit test suite
 ruff check algorithms scripts tests
 pytest -q --cache-clear
 ```

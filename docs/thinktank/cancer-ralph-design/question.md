@@ -4,7 +4,8 @@
 
 ## Context
 
-CEO wants a fork of `C:\dev\projects\live-forever` retargeted at cancer/oncology cure research in `C:\dev\projects\cancer-research`.
+CEO wants the local `live-forever` repository retargeted into this cancer/oncology cure
+research repository.
 
 Live-forever is a literature + systems research engine with:
 - `corpus/sources.yaml` curated sources

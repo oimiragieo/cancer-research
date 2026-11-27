@@ -153,7 +153,7 @@
 ## Verification commands
 
 ```powershell
-cd C:\dev\projects\live-forever
+Set-Location (git rev-parse --show-toplevel)
 python scripts\status.py
 python scripts\validate_corpus.py
 pytest -q --cache-clear
